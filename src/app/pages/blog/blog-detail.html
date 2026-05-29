@@ -1,0 +1,185 @@
+<div class="py-12 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 z-10 relative">
+  <!-- Back and Breadcrumb Indicator -->
+  <div class="mb-8 animate-fade-in">
+    <a 
+      [routerLink]="['/blog']" 
+      class="inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold text-gray-400 hover:text-white bg-white/5 hover:bg-white/10 border border-white/5 transition-all group cursor-pointer active:scale-95"
+      [title]="uiStrings.backToList">
+      <mat-icon class="!text-sm h-4 w-4 bg-clip-text transition-transform group-hover:-translate-x-1 duration-300">arrow_back</mat-icon>
+      <span>{{ uiStrings.backToList }}</span>
+    </a>
+  </div>
+
+  @if (article()) {
+    <!-- Dynamic Article Content Block -->
+    <article class="space-y-8 animate-fade-in duration-500">
+      
+      <!-- Card Image + Title Overlay Banner -->
+      <div class="relative rounded-3xl overflow-hidden glass-card border border-white/10 shadow-2xl h-[280px] sm:h-[400px]">
+        <img 
+          [src]="article()?.coverImage" 
+          [alt]="article()?.title" 
+          referrerpolicy="no-referrer"
+          class="w-full h-full object-cover opacity-60 filter saturate-110"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/40 to-transparent"></div>
+        
+        <!-- Post Category & Date Details floating at bottom of image -->
+        <div class="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8 sm:right-8 space-y-3">
+          <div class="flex items-center space-x-2.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white font-mono text-[10px] font-bold uppercase tracking-wider">
+              {{ article()?.category }}
+            </span>
+            <span class="text-xs font-mono text-gray-300">{{ article()?.date }}</span>
+            <span class="text-xs text-gray-400 font-mono">• &nbsp;{{ article()?.readTime }}</span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl font-display font-bold text-white tracking-tight leading-tight">
+            {{ article()?.title }}
+          </h1>
+        </div>
+      </div>
+
+      <!-- Main Column and Meta Sidebar -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Article Text Sections on Left -->
+        <div class="lg:col-span-8 p-6 sm:p-10 rounded-3xl glass-card border border-white/5 space-y-8 shadow-xl">
+          @if (article()?.contentSections) {
+            @for (section of article()?.contentSections; track $index) {
+              <div class="space-y-4">
+                @if (section.heading) {
+                  <h2 class="text-xl font-display font-bold text-white tracking-tight border-b border-white/5 pb-2">
+                    {{ section.heading }}
+                  </h2>
+                }
+                @for (paragraph of section.paragraphs; track paragraph) {
+                  <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-sans text-justify">
+                    {{ paragraph }}
+                  </p>
+                }
+              </div>
+            }
+          } @else {
+            <p class="text-sm text-gray-400 italic">
+              {{ article()?.excerpt }}
+            </p>
+          }
+
+          <!-- Tag Cloud indicator -->
+          <div class="pt-6 border-t border-white/5 flex flex-wrap gap-2 items-center">
+            <mat-icon class="text-gray-500 !text-sm leading-none h-4 w-4 mr-1">local_offer</mat-icon>
+            @for (tag of article()?.tags; track tag) {
+              <span class="px-3 py-1 rounded-full bg-white/5 border border-white/5 text-[11px] font-mono text-gray-400 hover:text-white transition-colors">
+                #{{ tag }}
+              </span>
+            }
+          </div>
+        </div>
+
+        <!-- Sidebar Actions on Right -->
+        <aside class="lg:col-span-4 space-y-6">
+          <div class="p-6 rounded-3xl glass-card border border-white/5 space-y-4 shadow-lg">
+            <h3 class="font-display font-bold text-sm text-white tracking-tight uppercase font-mono text-gray-400">
+              {{ uiStrings.shareText }}
+            </h3>
+            <p class="text-xs text-gray-400 leading-relaxed font-sans">
+              Help spread the word about this research. Feel free to copy and share the local address with other engineering teams.
+            </p>
+            <div class="pt-2 flex gap-2">
+              <button 
+                class="flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 rounded-xl hover:bg-emerald-500/20 active:scale-95 transition-all cursor-pointer"
+                title="Copy Link">
+                <mat-icon class="!text-xs h-3.5 w-3.5 leading-none">link</mat-icon>
+                <span>URL Link</span>
+              </button>
+              <button 
+                class="flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2 text-xs font-semibold text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 rounded-xl hover:bg-indigo-500/20 active:scale-95 transition-all cursor-pointer"
+                title="Share PDF">
+                <mat-icon class="!text-xs h-3.5 w-3.5 leading-none">share</mat-icon>
+                <span>Socials</span>
+              </button>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </article>
+
+    <!-- Related Articles Carousel Block -->
+    <section class="py-16 space-y-10 animate-fade-in">
+      <div class="text-left border-l-4 border-emerald-500 pl-4 space-y-1">
+        <h2 class="text-2xl font-display font-bold text-white tracking-tight">
+          {{ uiStrings.relatedHeading }} <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">{{ uiStrings.relatedAccent }}</span>
+        </h2>
+        <p class="text-gray-400 text-xs">
+          {{ uiStrings.relatedDescription }}
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl">
+        @for (post of relatedArticles(); track post.id) {
+          <article class="group rounded-2xl glass-card overflow-hidden flex flex-col justify-between hover:border-emerald-500/30 transition-all glow-card duration-300">
+            <div>
+              <div class="relative h-40 bg-gray-950 overflow-hidden">
+                <img 
+                  [src]="post.coverImage" 
+                  [alt]="post.title" 
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 px-2 py-0.5 rounded bg-emerald-500 text-white font-mono text-[10px] font-bold uppercase tracking-wider">
+                  {{ post.category }}
+                </span>
+              </div>
+
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between text-[11px] text-gray-500 font-mono">
+                  <span>{{ post.date }}</span>
+                  <span>{{ post.readTime }}</span>
+                </div>
+                
+                <h3 class="font-display font-bold text-base text-gray-200 group-hover:text-white transition-colors">
+                  {{ post.title }}
+                </h3>
+                
+                <p class="text-xs text-gray-400 leading-relaxed line-clamp-2">
+                  {{ post.excerpt }}
+                </p>
+              </div>
+            </div>
+
+            <!-- Link -->
+            <div class="p-6 pt-0 space-y-4">
+              <a [routerLink]="['/blog', post.id]" class="inline-flex items-center space-x-1 text-xs font-semibold text-emerald-400 hover:text-emerald-300 cursor-pointer">
+                <span>{{ uiStrings.readMoreBtn }}</span>
+                <mat-icon class="!text-sm">arrow_forward</mat-icon>
+              </a>
+            </div>
+          </article>
+        }
+      </div>
+    </section>
+
+  } @else {
+    
+    <!-- Elegant Not Found Page State -->
+    <div class="text-center py-20 bg-white/5 border border-white/5 rounded-3xl max-w-lg mx-auto p-8 space-y-6 animate-fade-in">
+      <div class="h-16 w-16 bg-white/5 hover:bg-white/10 rounded-full flex items-center justify-center text-gray-400 mx-auto">
+        <mat-icon class="scale-125 text-indigo-400">warning_amber</mat-icon>
+      </div>
+      
+      <div class="space-y-2">
+        <h2 class="text-xl font-display font-bold text-white">{{ uiStrings.notFoundHeading }}</h2>
+        <p class="text-xs text-gray-400 leading-relaxed">{{ uiStrings.notFoundDescription }}</p>
+      </div>
+
+      <a 
+        [routerLink]="['/blog']" 
+        class="inline-flex items-center space-x-2 px-5 py-2.5 text-xs font-semibold text-white bg-gradient-to-r from-emerald-500 to-indigo-500 rounded-xl hover:opacity-95 shadow-md active:scale-95 transition-all cursor-pointer">
+        <span>{{ uiStrings.notFoundAction }}</span>
+      </a>
+    </div>
+
+  }
+</div>

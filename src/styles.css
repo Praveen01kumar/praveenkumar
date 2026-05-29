@@ -1,0 +1,334 @@
+/* Beautiful Custom Typography and Theme Setup */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --animate-float-slow: float-slow 8s ease-in-out infinite;
+  --animate-float-medium: float-medium 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse-slow 4s ease-in-out infinite;
+  --animate-glow-border: glow-border 2s ease-in-out infinite;
+  
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(2deg); }
+  }
+  @keyframes float-medium {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(-1deg); }
+  }
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(1.05); }
+  }
+  @keyframes glow-border {
+    0%, 100% { border-color: #10b98133; box-shadow: 0 0 10px #10b9811a; }
+    50% { border-color: #6366f199; box-shadow: 0 0 20px #6366f14d; }
+  }
+}
+
+/* Custom Base Styles */
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #030714;
+  color: #f3f4f6;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light mode overrides inside app if dark mode is toggled off */
+body.light-mode {
+  color-scheme: light;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+body.light-mode ::-webkit-scrollbar-track {
+  background: #e8f3ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
+body.light-mode ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+body.light-mode ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Utilities for Cyberpunk Effects */
+.cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, #ffffff05 1px, transparent 1px),
+    linear-gradient(to bottom, #ffffff05 1px, transparent 1px);
+}
+body.light-mode .cyber-grid {
+  background-image: 
+    linear-gradient(to right, #00000004 1px, transparent 1px),
+    linear-gradient(to bottom, #00000004 1px, transparent 1px);
+}
+
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glow-card:hover {
+  box-shadow: 0 10px 40px -10px #6366f140;
+}
+
+.glass-morphic {
+  background: #0f172a73;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid #ffffff1a;
+  box-shadow: 0 8px 32px 0 #0000004d;
+}
+
+body.light-mode .glass-morphic {
+  background: #ffffffa6;
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid #0f172a14;
+  box-shadow: 0 8px 32px 0 #0f172a0d;
+}
+
+.glass-card {
+  background: #ffffff05;
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+  border: 1px solid #ffffff14;
+  box-shadow: 0 4px 30px #00000026;
+}
+
+body.light-mode .glass-card {
+  background: #ffffff8c;
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid #0f172a14;
+  box-shadow: 0 4px 30px #0f172a08;
+}
+
+.glass-input {
+  background: #00000033;
+  border: 1px solid #ffffff14;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+body.light-mode .glass-input {
+  background: #ffffffd9;
+  border: 1px solid #0f172a1f;
+  color: #0f172a;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* LIGHT MODE SPECIFIC GLASS THEME OVERRIDES */
+body.light-mode {
+  color-scheme: light;
+  background-color: #e8f3ff !important; /* Soft stylish light-clash background */
+  color: #0f172a !important;
+}
+
+/* Base headings & titles */
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4,
+body.light-mode h5,
+body.light-mode h6,
+body.light-mode .text-white,
+body.light-mode .text-gray-50,
+body.light-mode .text-gray-100 {
+  color: #0f172a !important;
+}
+
+body.light-mode p,
+body.light-mode span,
+body.light-mode label,
+body.light-mode li,
+body.light-mode .text-gray-200,
+body.light-mode .text-gray-300 {
+  color: #334155 !important;
+}
+
+body.light-mode .text-gray-400 {
+  color: #475569 !important; 
+}
+
+body.light-mode .text-gray-500 {
+  color: #64748b !important;
+}
+
+/* Background panel overrides */
+body.light-mode .bg-gray-950,
+body.light-mode .bg-gray-900,
+body.light-mode .bg-gray-950\/45,
+body.light-mode .bg-gray-950\/60,
+body.light-mode .bg-gray-950\/70,
+body.light-mode .bg-gray-950\/80 {
+  background-color: #ffffff73 !important;
+  border-color: #0f172a14 !important;
+  color: #0f172a !important;
+}
+
+body.light-mode .bg-white\/5 {
+  background-color: #0f172a0a !important;
+}
+
+body.light-mode .bg-white\/10 {
+  background-color: #0f172a14 !important;
+}
+
+/* Borders overrides */
+body.light-mode .border-white\/5 {
+  border-color: #0f172a0f !important;
+}
+
+body.light-mode .border-white\/10 {
+  border-color: #0f172a1a !important;
+}
+
+body.light-mode .border-white\/15,
+body.light-mode .border-white\/20,
+body.light-mode .border-white\/25 {
+  border-color: #0f172a24 !important;
+}
+
+/* Active navigations active tab */
+body.light-mode .text-emerald-400,
+body.light-mode .text-emerald-500 {
+  color: #059669 !important; /* Rich green for daylight readability */
+}
+
+body.light-mode .border-emerald-500\/20,
+body.light-mode .border-emerald-500\/25,
+body.light-mode .border-emerald-500\/30,
+body.light-mode .border-emerald-500\/40,
+body.light-mode .border-emerald-500\/50 {
+  border-color: #05966940 !important;
+}
+
+body.light-mode .bg-emerald-500\/5 {
+  background-color: #0596690d !important;
+}
+
+body.light-mode .bg-emerald-500\/10 {
+  background-color: #0596691a !important;
+}
+
+body.light-mode .bg-emerald-500\/20 {
+  background-color: #05966926 !important;
+}
+
+/* Indigo colors for accents in light mode */
+body.light-mode .text-indigo-400,
+body.light-mode .text-indigo-300 {
+  color: #4f46e5 !important; /* Deep Indigo for reader high-contrast */
+}
+
+body.light-mode .bg-indigo-500\/5 {
+  background-color: #4f46e50f !important;
+}
+
+body.light-mode .bg-indigo-500\/10 {
+  background-color: #4f46e51a !important;
+}
+
+body.light-mode .bg-indigo-500\/20 {
+  background-color: #4f46e526 !important;
+}
+
+body.light-mode .border-indigo-500\/15,
+body.light-mode .border-indigo-500\/20,
+body.light-mode .border-indigo-500\/40 {
+  border-color: #4f46e533 !important;
+}
+
+/* Cyber grid background color adjustment for daylight */
+body.light-mode .cyber-grid {
+  background-image: 
+    linear-gradient(to right, #0f172a05 1px, transparent 1px),
+    linear-gradient(to bottom, #0f172a05 1px, transparent 1px);
+}
+
+/* Chat drawer layout corrections */
+body.light-mode .bg-gray-900 {
+  background-color: #ffffffcc !important;
+}
+
+body.light-mode .bg-gray-950\/45 {
+  background-color: #f1f5f9a6 !important;
+}
+
+/* Icons styling adjustments in light mode */
+body.light-mode .text-gray-400 mat-icon,
+body.light-mode mat-icon.text-gray-400 {
+  color: #475569 !important;
+}
+
+/* Contact and Connect section overrides for Light Mode to cancel dark background-image gradients */
+body.light-mode #contact,
+body.light-mode .bg-gradient-to-t.from-gray-950.to-gray-900 {
+  background: #e8f3ff !important; /* Elegant slate background */
+  background-image: none !important; /* Cancel the dark linear gradient */
+  border-color: #0f172a14 !important;
+}
+
+/* Ensure text gradient functions flawlessly in Light Mode */
+body.light-mode .text-gradient {
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+}
+
+/* Dynamic Placeholder colors inside fields for Light Mode */
+body.light-mode input::placeholder,
+body.light-mode textarea::placeholder {
+  color: #94a3b8 !important; /* Soft high-contrast text label */
+}
+
+/* Cyan color accents adjusted specifically for light mode readability */
+body.light-mode .text-cyan-400,
+body.light-mode .text-cyan-300 {
+  color: #0891b2 !important; /* Rich responsive cyan/teal in daylight mode */
+}
+
+body.light-mode .bg-cyan-500\/5 {
+  background-color: #0891b20d !important;
+}
+
+body.light-mode .bg-cyan-500\/10 {
+  background-color: #0891b21a !important;
+}
+
+body.light-mode .bg-cyan-500\/20 {
+  background-color: #0891b226 !important;
+}
+
+body.light-mode .border-cyan-500\/15,
+body.light-mode .border-cyan-500\/20 {
+  border-color: #0891b233 !important;
+}

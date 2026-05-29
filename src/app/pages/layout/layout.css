@@ -1,0 +1,25 @@
+/* Component-specific styling */
+.nav-link-active {
+  color: #10b981; /* Emerald-500 */
+}
+
+body.light-mode .nav-link-active {
+  color: #059669; /* Emerald-600 */
+}
+
+.timeline-dot::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #10b981;
+  top: 6px;
+  left: -6px;
+  box-shadow: 0 0 10px #10b981;
+}
+
+/* Scroll snap offsets and custom transitions */
+section {
+  scroll-margin-top: 5rem;
+}

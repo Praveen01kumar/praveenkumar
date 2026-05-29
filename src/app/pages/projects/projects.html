@@ -1,0 +1,201 @@
+<!-- Featured Projects Section with Interactive Categories -->
+<section id="projects" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10 relative">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 animate-fade-in">
+    <div class="space-y-4 max-w-2xl">
+      <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
+        Featured <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">Case Projects</span>
+      </h2>
+      <p class="text-gray-400 text-sm">
+        A selection of modern web creations and analytics workspaces designed with strict load limits, accessible structures, and fully responsive grid flows.
+      </p>
+    </div>
+
+    <!-- Tech tags selector -->
+    <div class="flex flex-wrap gap-2">
+      @for (tag of projectCategories(); track tag) {
+        <button 
+          (click)="setFilter(tag)"
+          class="px-4 py-2 text-xs font-semibold rounded-xl border transition-all cursor-pointer"
+          [class.bg-emerald-500]="projectFilter() === tag"
+          [class.text-white]="projectFilter() === tag"
+          [class.border-emerald-500/50]="projectFilter() === tag"
+          [class.bg-white/5]="projectFilter() !== tag"
+          [class.text-gray-300]="projectFilter() !== tag"
+          [class.border-white/10]="projectFilter() !== tag"
+          [class.hover:bg-white/10]="projectFilter() !== tag">
+          {{ tag }}
+        </button>
+      }
+    </div>
+  </div>
+
+  <!-- Project Cards Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    @for (p of filteredProjects(); track p.id) {
+      <div class="group rounded-2xl glass-card overflow-hidden flex flex-col justify-between hover:border-emerald-500/30 transition-all glow-card duration-300">
+        <div class="relative h-48 sm:h-52 bg-gray-950 overflow-hidden flex items-center justify-center">
+          <img 
+            [src]="p.image" 
+            [alt]="p.title" 
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent"></div>
+          
+          <span class="absolute top-4 right-4 px-2.5 py-1 rounded-lg bg-emerald-500 text-white font-mono text-[10px] font-bold uppercase tracking-wider">
+            {{ p.category }}
+          </span>
+        </div>
+
+        <div class="p-6 space-y-4">
+          <h3 class="font-display font-bold text-lg text-white group-hover:text-emerald-400 transition-colors">
+            {{ p.title }}
+          </h3>
+          
+          <p class="text-xs text-gray-400 leading-relaxed line-clamp-3">
+            {{ p.description }}
+          </p>
+
+          <!-- Metrics Badge -->
+          @if (p.metrics) {
+            <div class="p-2 rounded-lg bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400 font-semibold flex items-center">
+              <mat-icon class="text-xs mr-1">trending_up</mat-icon>
+              <span>{{ p.metrics }}</span>
+            </div>
+          }
+
+          <!-- Tech Badges Loop -->
+          <div class="flex flex-wrap gap-1.5 pt-2">
+            @for (t of p.tech; track t) {
+              <span class="px-2 py-0.5 rounded bg-white/5 border border-white/5 text-[10px] text-mono text-gray-400 font-mono">
+                {{ t }}
+              </span>
+            }
+          </div>
+        </div>
+
+        <!-- Project Actions footer -->
+        <div class="p-6 pt-0 border-t border-white/5 flex items-center justify-between">
+          <button 
+            (click)="openProjectModal(p)"
+            class="text-xs font-semibold text-emerald-400 hover:text-emerald-300 flex items-center space-x-1 cursor-pointer">
+            <span>View Details</span>
+            <mat-icon>visibility</mat-icon>
+          </button>
+
+          <div class="flex items-center space-x-2">
+            <a 
+              [href]="p.githubUrl" 
+              target="_blank" 
+              class="p-2 border border-white/10 bg-white/5 hover:bg-white/10 rounded-lg text-gray-300 hover:text-white transition-colors animate-all"
+              title="View on GitHub">
+              <mat-icon class="scale-90">code</mat-icon>
+            </a>
+            <a 
+              [href]="p.liveUrl" 
+              target="_blank" 
+              class="p-2 border border-emerald-500/20 bg-emerald-500/10 hover:bg-emerald-500/20 rounded-lg text-emerald-400 hover:text-emerald-300 transition-colors animate-all"
+              title="Visit Live Demopage">
+              <mat-icon class="scale-90">launch</mat-icon>
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</section>
+
+<!-- Interactive Project Details Modal popup -->
+@if (selectedProject(); as proj) {
+  <div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-gray-950/80 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl rounded-2xl glass-morphic overflow-hidden shadow-2xl animate-float-medium">
+      
+      <!-- Close Trigger -->
+      <button 
+        (click)="closeProjectModal()"
+        class="absolute top-4 right-4 p-2 rounded-xl border border-white/10 bg-gray-950/60 text-gray-400 hover:text-white transition-colors focus:outline-none z-10 cursor-pointer"
+        title="Close dialog panel">
+        <mat-icon>close</mat-icon>
+      </button>
+
+      <!-- Case visual image -->
+      <div class="h-48 sm:h-56 bg-gray-950 relative">
+        <img 
+          [src]="proj.image" 
+          [alt]="proj.title" 
+          referrerpolicy="no-referrer"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent"></div>
+        <div class="absolute bottom-6 left-6">
+          <span class="px-2.5 py-1 rounded bg-emerald-500 text-white font-mono text-[9px] font-bold uppercase tracking-wider">
+            {{ proj.category }}
+          </span>
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-white pt-2">
+            {{ proj.title }}
+          </h3>
+        </div>
+      </div>
+
+      <!-- Details container scrollable -->
+      <div class="p-6 space-y-4 max-h-[60vh] overflow-y-auto">
+        
+        <p class="text-xs text-gray-300 leading-relaxed">
+          {{ proj.description }}
+        </p>
+
+        <!-- Metrics badge highlighted -->
+        @if (proj.metrics) {
+          <div class="p-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10 text-xs text-emerald-400 font-semibold flex items-center">
+            <mat-icon class="mr-1.5 text-sm">trending_up</mat-icon>
+            <span>Speed and performance stats: {{ proj.metrics }}</span>
+          </div>
+        }
+
+        <!-- Bullet descriptions lists -->
+        <div class="space-y-2.5">
+          <span class="block font-mono text-[10px] text-gray-500 uppercase tracking-widest leading-none font-bold">Key Engineering Components:</span>
+          <ul class="space-y-2 text-xs text-gray-400">
+            @for (feat of proj.features; track feat) {
+              <li class="flex items-start">
+                <mat-icon class="text-emerald-500 mr-2 !text-sm leading-none h-4 w-4 flex-shrink-0">subdirectory_arrow_right</mat-icon>
+                <span>{{ feat }}</span>
+              </li>
+            }
+          </ul>
+        </div>
+
+        <!-- Tech tags lists -->
+        <div class="space-y-1.5 pt-2">
+          <span class="block font-mono text-[10px] text-gray-500 uppercase tracking-widest leading-none font-bold">Engineered With:</span>
+          <div class="flex flex-wrap gap-1.5">
+            @for (t of proj.tech; track t) {
+              <span class="px-2.5 py-1 rounded bg-white/5 border border-white/5 text-[10px] text-mono text-gray-400 font-mono font-semibold">
+                {{ t }}
+              </span>
+            }
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer CTA links -->
+      <div class="p-6 border-t border-white/10 flex justify-end space-x-2 bg-gray-950/40">
+        <a 
+          [href]="proj.githubUrl" 
+          target="_blank" 
+          class="flex items-center space-x-2 px-4 py-2.5 font-semibold text-xs text-gray-300 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:text-white transition-all">
+          <mat-icon class="!text-sm">code</mat-icon>
+          <span>Repository</span>
+        </a>
+        <a 
+          [href]="proj.liveUrl" 
+          target="_blank" 
+          class="flex items-center space-x-2 px-4 py-2.5 font-semibold text-xs text-white bg-emerald-500 rounded-xl hover:bg-emerald-600 transition-all">
+          <mat-icon class="!text-sm">launch</mat-icon>
+          <span>Live Site URL</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+}
