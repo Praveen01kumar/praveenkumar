@@ -3,45 +3,44 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
     <!-- Logotype -->
     <a routerLink="/" (click)="scrollToTop()" class="flex items-center space-x-2 group">
-      <div class="h-10 w-10 rounded-xl bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 group-hover:border-emerald-500/40 transition-colors">
+      <div
+        class="h-10 w-10 rounded-xl bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 group-hover:border-emerald-500/40 transition-colors">
         <mat-icon class="text-emerald-500">terminal</mat-icon>
       </div>
-      <span class="font-display font-medium text-lg tracking-wide text-gray-100 group-hover:text-emerald-400 transition-colors">
-        {{ dev.firstName }}.<span class="text-emerald-500">AI</span>
+      <span
+        class="font-display font-medium text-lg tracking-wide text-gray-100 group-hover:text-emerald-400 transition-colors">
+        {{ dev.firstName }}.<span class="text-emerald-500">Kumar</span>
       </span>
     </a>
 
     <!-- Desktop Navigation Links -->
     <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
       @for (item of navigation; track item.id) {
-        <a 
-          [routerLink]="'/' + (item.id === 'home' ? '' : (item.id === 'ai' ? 'ai-hub' : (item.id === 'cases' ? 'case-studies' : item.id)))"
-          (click)="scrollToTop()" [routerLinkActiveOptions]="{ exact: true }"
-          routerLinkActive="text-emerald-500 nav-link-active"
-          class="px-3 py-2 text-sm font-medium transition-colors hover:text-emerald-400 text-gray-400">
-          {{ item.label }}
-        </a>
+      <a [routerLink]="'/' + (item.id === 'home' ? '' : (item.id === 'ai' ? 'ai-hub' : (item.id === 'cases' ? 'case-studies' : item.id)))"
+        (click)="scrollToTop()" [routerLinkActiveOptions]="{ exact: true }"
+        routerLinkActive="text-emerald-500 nav-link-active"
+        class="px-3 py-2 text-sm font-medium transition-colors hover:text-emerald-400 text-gray-400">
+        {{ item.label }}
+      </a>
       }
     </nav>
 
     <!-- Header Actions (Desktop and Laptop only) -->
     <div class="hidden md:flex items-center space-x-3">
       <!-- Dark/Light Theme Toggle -->
-      <button 
-        (click)="toggleTheme()" 
-        class="p-2.5 rounded-xl border border-white/5 bg-white/5 text-gray-300 hover:text-emerald-400 hover:bg-white/10 transition-all focus:outline-none cursor-pointer"
+      <button (click)="toggleTheme()"
+        class="h-10 w-10 rounded-xl flex items-center justify-center border border-white/10 group-hover:border-emerald-500/40 transition-colors cursor-pointer"
         title="Toggle Visual Theme">
         @if (darkMode()) {
-          <mat-icon class="text-emerald-400">light_mode</mat-icon>
+        <mat-icon class="text-emerald-400">light_mode</mat-icon>
         } @else {
-          <mat-icon class="text-indigo-600">dark_mode</mat-icon>
+        <mat-icon class="text-indigo-600">dark_mode</mat-icon>
         }
       </button>
     </div>
 
     <!-- Hamburger & Action Button on Mobile & Tablets -->
-    <button 
-      (click)="toggleMobileMenu()" 
+    <button (click)="toggleMobileMenu()"
       class="flex md:hidden p-2.5 rounded-xl border border-white/5 bg-white/5 text-gray-300 hover:text-emerald-400 hover:bg-white/10 transition-all focus:outline-none cursor-pointer"
       [title]="mobileMenuOpen() ? 'Close Navigation Menu' : 'Open Navigation Menu'">
       <mat-icon>{{ mobileMenuOpen() ? 'close' : 'menu' }}</mat-icon>
@@ -50,44 +49,43 @@
 
   <!-- Collapsible Mobile & Tablet Dropdown Panel Overlay -->
   @if (mobileMenuOpen()) {
-    <div class="md:hidden glass-morphic border-t border-white/10 py-5 px-4 space-y-4 absolute top-20 left-0 right-0 z-40 shadow-2xl animate-fade-in">
-      <nav class="flex flex-col space-y-1">
-        @for (item of navigation; track item.id) {
-          <a 
-            [routerLink]="'/' + (item.id === 'home' ? '' : (item.id === 'ai' ? 'ai-hub' : (item.id === 'cases' ? 'case-studies' : item.id)))"
-            (click)="scrollToTop(); closeMobileMenu()" [routerLinkActiveOptions]="{ exact: true }"
-            routerLinkActive="text-emerald-500 bg-white/5"
-            class="px-4 py-3 rounded-xl text-sm font-semibold transition-colors hover:text-emerald-400 hover:bg-white/5 text-gray-300 flex items-center justify-between">
-            <span>{{ item.label }}</span>
-            <mat-icon class="text-gray-500 !text-xs h-3.5 w-3.5">chevron_right</mat-icon>
-          </a>
-        }
-      </nav>
+  <div
+    class="md:hidden glass-morphic transition-all duration-300 shadow-lg border-t border-white/10 py-5 px-4 space-y-4 absolute top-20 left-0 right-0 z-40 shadow-2xl animate-fade-in">
+    <nav class="flex flex-col space-y-1">
+      @for (item of navigation; track item.id) {
+      <a [routerLink]="'/' + (item.id === 'home' ? '' : (item.id === 'ai' ? 'ai-hub' : (item.id === 'cases' ? 'case-studies' : item.id)))"
+        (click)="scrollToTop(); closeMobileMenu()" [routerLinkActiveOptions]="{ exact: true }"
+        routerLinkActive="text-emerald-500 bg-white/5"
+        class="px-4 py-3 rounded-xl text-sm font-semibold transition-colors hover:text-emerald-400 hover:bg-white/5 text-gray-300 flex items-center justify-between">
+        <span>{{ item.label }}</span>
+        <mat-icon class="text-gray-500 !text-xs h-3.5 w-3.5">chevron_right</mat-icon>
+      </a>
+      }
+    </nav>
 
-      <!-- More Actions Collapsible Block -->
-      <div class="pt-4 border-t border-white/5 space-y-3">
-        <div class="px-4 text-[10px] font-mono uppercase tracking-wider text-gray-500">
-          More Actions
-        </div>
+    <!-- More Actions Collapsible Block -->
+    <div class="pt-4 border-t border-white/5 space-y-3">
+      <div class="px-4 text-[10px] font-mono uppercase tracking-wider text-gray-500">
+        More Actions
+      </div>
 
-        <div class="flex items-center justify-between px-4 py-1">
-          <span class="text-xs font-semibold text-gray-300">Visual Theme</span>
-          
-          <!-- Theme Switcher as requested inside more action button -->
-          <button 
-            (click)="toggleTheme()" 
-            class="flex items-center space-x-2 px-3 py-2 rounded-xl border border-white/5 bg-white/5 hover:bg-white/10 text-gray-300 hover:text-emerald-400 transition-all cursor-pointer">
-            @if (darkMode()) {
-              <mat-icon class="text-emerald-400 !text-sm leading-none h-4 w-4">light_mode</mat-icon>
-              <span class="text-xs">Light Mode</span>
-            } @else {
-              <mat-icon class="text-indigo-600 !text-sm leading-none h-4 w-4">dark_mode</mat-icon>
-              <span class="text-xs">Dark Mode</span>
-            }
-          </button>
-        </div>
+      <div class="flex items-center justify-between px-4 py-1">
+        <span class="text-xs font-semibold text-gray-300">Visual Theme</span>
+
+        <!-- Theme Switcher as requested inside more action button -->
+        <button (click)="toggleTheme()"
+          class="flex items-center space-x-2 px-3 py-2 rounded-xl border border-white/5 bg-white/5 hover:bg-white/10 text-gray-300 hover:text-emerald-400 transition-all cursor-pointer">
+          @if (darkMode()) {
+          <mat-icon class="text-emerald-400 !text-sm leading-none h-4 w-4 -mb-2">light_mode</mat-icon>
+          <span class="text-xs">Light Mode</span>
+          } @else {
+          <mat-icon class="text-indigo-600 !text-sm leading-none h-4 w-4 -mb-2">dark_mode</mat-icon>
+          <span class="text-xs">Dark Mode</span>
+          }
+        </button>
       </div>
     </div>
+  </div>
   }
 </header>
 
@@ -95,8 +93,11 @@
   <!-- Glowing Background Orbs (Artistic SaaS feel) -->
   <div class="absolute inset-0 pointer-events-none overflow-hidden z-0">
     <div class="absolute -top-40 right-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
-    <div class="absolute top-[30%] -left-20 w-[450px] h-[450px] bg-indigo-500/5 rounded-full blur-3xl animate-pulse-slow"></div>
-    <div class="absolute bottom-[20%] right-[-10%] w-96 h-96 bg-violet-500/5 rounded-full blur-3xl animate-pulse-slow"></div>
+    <div
+      class="absolute top-[30%] -left-20 w-[450px] h-[450px] bg-indigo-500/5 rounded-full blur-3xl animate-pulse-slow">
+    </div>
+    <div class="absolute bottom-[20%] right-[-10%] w-96 h-96 bg-violet-500/5 rounded-full blur-3xl animate-pulse-slow">
+    </div>
   </div>
 
   <!-- The actual routed page goes here -->
@@ -111,165 +112,152 @@
     <div class="flex flex-col md:flex-row justify-between items-center gap-6">
       <!-- Footer brand logotype -->
       <a routerLink="/" (click)="scrollToTop()" class="flex items-center space-x-2 group">
-        <div class="h-8 w-8 rounded-lg bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 group-hover:border-emerald-500/40 transition-colors">
-          <mat-icon class="text-emerald-500 !text-sm leading-none h-4 w-4">terminal</mat-icon>
+        <div
+          class="h-8 w-8 rounded-lg bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 group-hover:border-emerald-500/40 transition-colors">
+          <mat-icon class="text-emerald-500 !text-sm leading-none h-4 w-4 ml-2 -mb-2">terminal</mat-icon>
         </div>
-        <span class="font-display font-medium text-sm tracking-wide text-gray-100 group-hover:text-emerald-400 transition-colors">
-          {{ dev.firstName }}.<span class="text-emerald-500">AI</span>
+        <span
+          class="font-display font-medium text-sm tracking-wide text-gray-100 group-hover:text-emerald-400 transition-colors">
+          {{ dev.firstName }}.<span class="text-emerald-500">Kumar</span>
         </span>
       </a>
 
       <!-- Horizontal links lists -->
       <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-gray-400">
         @for (item of navigation; track item.id) {
-          <a 
-            [routerLink]="'/' + (item.id === 'home' ? '' : (item.id === 'ai' ? 'ai-hub' : (item.id === 'cases' ? 'case-studies' : item.id)))" 
-            (click)="scrollToTop()"
-            class="hover:text-emerald-400 transition-colors">
-            {{ item.label }}
-          </a>
+        <a [routerLink]="'/' + (item.id === 'home' ? '' : (item.id === 'ai' ? 'ai-hub' : (item.id === 'cases' ? 'case-studies' : item.id)))"
+          (click)="scrollToTop()" class="hover:text-emerald-400 transition-colors">
+          {{ item.label }}
+        </a>
         }
       </div>
 
       <!-- Action: back to top button -->
-      <button 
-        (click)="scrollToTop()"
+      <button (click)="scrollToTop()"
         class="flex items-center space-x-1.5 px-4 py-2 rounded-xl bg-white/5 border border-white/5 text-xs font-semibold text-gray-400 hover:text-white hover:bg-white/10 transition-all cursor-pointer"
         title="Scroll back up to standard welcome message">
         <span>To Top</span>
-        <mat-icon class="!text-xs leading-none h-3 w-3">arrow_upward</mat-icon>
+        <mat-icon class="!text-xs leading-none h-3 w-3" style="margin-bottom: -10px;">arrow_upward</mat-icon>
       </button>
     </div>
 
-    <div class="pt-8 mt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center text-[10px] text-gray-500 font-mono gap-4 font-mono">
+    <div
+      class="pt-8 mt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center text-[10px] text-gray-500 font-mono gap-4 font-mono">
       <span>&copy; {{ portfolioData.seoAndMeta.title.slice(0, 13) }}. All operations recorded.</span>
-      <span>Designed with Zoneless Angular 21 Standalone & Gemini AI.</span>
+      <span>Designed with Zoneless Angular 21 Standalone.</span>
     </div>
   </div>
 </footer>
 
-<!-- floating Conversational Chat Widget ("Ask AI about me") -->
+<!-- floating Conversational Chat Widget ("Ask about me") -->
 <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end space-y-3">
-  
+
   @if (chatOpen()) {
-    <!-- Chat Window Container -->
-    <div class="w-[340px] h-[480px] sm:w-[380px] sm:h-[520px] rounded-3xl glass-morphic flex flex-col justify-between overflow-hidden animate-float-medium">
-      
-      <!-- Chat Header -->
-      <div class="p-4 bg-gradient-to-r from-emerald-600 to-indigo-600 flex justify-between items-center text-white">
-        <div class="flex items-center space-x-2.5">
-          <div class="h-8 w-8 rounded-lg bg-white/15 border border-white/20 flex items-center justify-center">
-            <mat-icon class="animate-pulse">psychology</mat-icon>
-          </div>
-          <div>
-            <h4 class="font-display font-semibold text-xs leading-none">Praveen's Digital Twin</h4>
-            <span class="text-[9px] text-emerald-200 mt-1 block">Powered by Gemini 3.5 Flash</span>
-          </div>
-        </div>
+  <!-- Chat Window Container -->
+  <div
+    class="w-[240px] h-[380px] sm:w-[380px] sm:h-[520px] rounded-3xl glass-morphic flex flex-col justify-between overflow-hidden animate-float-medium">
 
-        <button 
-          (click)="toggleChat()" 
-          class="p-1.5 rounded-lg hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
-          title="Minimize chat panel">
-          <mat-icon class="!text-base">close</mat-icon>
-        </button>
+    <!-- Chat Header -->
+    <div class="p-4 bg-gradient-to-r from-emerald-600 to-indigo-600 flex justify-between items-center text-white">
+      <div class="flex items-center space-x-2.5">
+        <div class="h-8 w-8 rounded-lg bg-white/15 border border-white/20 flex items-center justify-center">
+          <mat-icon class="animate-pulse">psychology</mat-icon>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold text-xs leading-none">Praveen's Digital Twin</h4>
+          <span class="text-[9px] text-emerald-200 mt-1 block">Powered by Gemini 3.5 Flash</span>
+        </div>
       </div>
 
-      <!-- Scrollable Message Body Grid -->
-      <div #chatScrollContainer class="flex-1 p-4 overflow-y-auto space-y-4 bg-gray-950/45 scrollbar-thin">
-        @for (m of chatMessages(); track $index) {
-          <div 
-            class="flex flex-col max-w-[85%] space-y-1 block"
-            [class.ml-auto]="m.role === 'user'"
-            [class.items-end]="m.role === 'user'"
-            [class.mr-auto]="m.role !== 'user'">
-            
-            <span class="font-mono text-[8px] text-gray-500 px-1">{{ m.role === 'user' ? 'Visitor' : 'Assistant AI' }} • {{ m.time }}</span>
-            
-            <div 
-              class="rounded-2xl p-3 text-xs leading-relaxed"
-              [class.bg-emerald-500]="m.role === 'user'"
-              [class.text-white]="m.role === 'user'"
-              [class.rounded-tr-none]="m.role === 'user'"
-              [class.bg-white/5]="m.role !== 'user'"
-              [class.text-gray-200]="m.role !== 'user'"
-              [class.border]="m.role !== 'user'"
-              [class.border-white/5]="m.role !== 'user'"
-              [class.rounded-tl-none]="m.role !== 'user'"
-              [style.white-space]="'pre-line'">
-              {{ m.text }}
-            </div>
-          </div>
-        }
+      <button (click)="toggleChat()"
+        class="p-1.5 rounded-lg hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
+        title="Minimize chat panel">
+        <mat-icon class="!text-base">close</mat-icon>
+      </button>
+    </div>
 
-        @if (chatLoading()) {
-          <!-- Chat AI Thinking bubble loader -->
-          <div class="mr-auto max-w-[85%] space-y-1 flex flex-col items-start block">
-            <span class="font-mono text-[8px] text-gray-500 px-1 font-mono">Assistant AI is thinking...</span>
-            <div class="rounded-2xl rounded-tl-none p-3 bg-white/5 border border-white/5 flex items-center space-x-1">
-              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-bounce delay-100"></span>
-              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-bounce delay-200"></span>
-              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-bounce delay-300"></span>
-            </div>
-          </div>
-        }
-      </div>
+    <!-- Scrollable Message Body Grid -->
+    <div #chatScrollContainer class="flex-1 p-4 overflow-y-auto space-y-4 bg-gray-950/45 scrollbar-thin">
+      @for (m of chatMessages(); track $index) {
+      <div class="flex flex-col max-w-[85%] space-y-1 block" [class.ml-auto]="m.role === 'user'"
+        [class.items-end]="m.role === 'user'" [class.mr-auto]="m.role !== 'user'">
 
-      <!-- Quick Preset Prompt chips (Only shown when not loading, to optimize room) -->
-      @if (!chatLoading()) {
-        <div class="px-4 py-2.5 border-t border-white/5 bg-gray-950 flex flex-wrap gap-1 max-h-24 overflow-y-auto select-none">
-          @for (preset of portfolioData.presetQuestions; track preset.id) {
-            <button 
-              (click)="askPresetQuestion(preset.question)"
-              class="px-2.5 py-1 text-[10px] font-medium text-gray-400 hover:text-white bg-white/5 hover:bg-emerald-500/15 border border-white/5 hover:border-emerald-500/20 rounded-lg transition-colors focus:outline-none cursor-pointer">
-              {{ preset.category }}?
-            </button>
-          }
+        <span class="font-mono text-[8px] text-gray-500 px-1">{{ m.role === 'user' ? 'Visitor' : 'Assistant AI' }} • {{
+          m.time }}</span>
+
+        <div class="rounded-2xl p-3 text-xs leading-relaxed" [class.bg-emerald-500]="m.role === 'user'"
+          [class.text-white]="m.role === 'user'" [class.rounded-tr-none]="m.role === 'user'"
+          [class.bg-white/5]="m.role !== 'user'" [class.text-gray-200]="m.role !== 'user'"
+          [class.border]="m.role !== 'user'" [class.border-white/5]="m.role !== 'user'"
+          [class.rounded-tl-none]="m.role !== 'user'" [style.white-space]="'pre-line'">
+          {{ m.text }}
         </div>
+      </div>
       }
 
-      <!-- Message Entry form fields -->
-      <div class="p-3 border-t border-white/10 bg-gray-900">
-        <form [formGroup]="chatForm" (ngSubmit)="onSubmitChat()" class="flex items-center space-x-1.5">
-          <input 
-            type="text" 
-            formControlName="message" 
-            placeholder="Ask AI about developer skills, cases..." 
-            class="flex-1 px-3 py-2 rounded-xl glass-input border border-white/10 focus:border-emerald-500/50 focus:outline-none text-xs text-gray-200"
-          />
-          <button 
-            type="submit" 
-            [disabled]="chatForm.invalid || chatLoading()"
-            class="p-2 bg-emerald-500 hover:bg-emerald-600 disabled:opacity-40 text-white rounded-xl focus:outline-none transition-colors cursor-pointer">
-            <mat-icon class="!text-sm block">send</mat-icon>
-          </button>
-        </form>
+      @if (chatLoading()) {
+      <!-- Chat Thinking bubble loader -->
+      <div class="mr-auto max-w-[85%] space-y-1 flex flex-col items-start block">
+        <span class="font-mono text-[8px] text-gray-500 px-1 font-mono">Assistant AI is thinking...</span>
+        <div class="rounded-2xl rounded-tl-none p-3 bg-white/5 border border-white/5 flex items-center space-x-1">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-bounce delay-100"></span>
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-bounce delay-200"></span>
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-bounce delay-300"></span>
+        </div>
       </div>
-
+      }
     </div>
+
+    <!-- Quick Preset Prompt chips (Only shown when not loading, to optimize room) -->
+    @if (!chatLoading()) {
+    <div
+      class="px-4 py-2.5 border-t border-white/5 bg-gray-950 flex flex-wrap gap-1 max-h-24 overflow-y-auto select-none">
+      @for (preset of portfolioData.presetQuestions; track preset.id) {
+      <button (click)="askPresetQuestion(preset.question)"
+        class="px-2.5 py-1 text-[10px] font-medium text-gray-400 hover:text-white bg-white/5 hover:bg-emerald-500/15 border border-white/5 hover:border-emerald-500/20 rounded-lg transition-colors focus:outline-none cursor-pointer">
+        {{ preset.category }}?
+      </button>
+      }
+    </div>
+    }
+
+    <!-- Message Entry form fields -->
+    <div class="p-3 border-t border-white/10 bg-gray-900">
+      <form [formGroup]="chatForm" (ngSubmit)="onSubmitChat()" class="flex items-center space-x-1.5">
+        <input type="text" formControlName="message" placeholder="Ask AI about developer skills, cases..."
+          class="flex-1 px-3 py-2 rounded-xl glass-input border border-white/10 focus:border-emerald-500/50 focus:outline-none text-xs text-gray-200" />
+        <button type="submit" [disabled]="chatForm.invalid || chatLoading()"
+          class="w-10 h-10 p-2 bg-emerald-500 hover:bg-emerald-600 disabled:opacity-40 text-white rounded-xl focus:outline-none transition-colors cursor-pointer">
+          <mat-icon class="!text-sm block">send</mat-icon>
+        </button>
+      </form>
+    </div>
+
+  </div>
   }
 
   <!-- Round Launcher bubble trigger component -->
-  <button 
-    (click)="toggleChat()" 
+  <button (click)="toggleChat()"
     class="relative h-14 w-14 rounded-full bg-gradient-to-r from-emerald-500 to-indigo-500 text-white flex items-center justify-center hover:opacity-90 shadow-2xl transition-all hover:scale-105 select-none focus:outline-none cursor-pointer"
     title="Open AI Digital Agent assistant widget">
-    
+
     <!-- Neon glowing outline ring -->
-    <span class="absolute inset-0 rounded-full bg-gradient-to-r from-emerald-500 to-indigo-500 blur-md opacity-50 animate-pulse"></span>
-    
+    <span
+      class="absolute inset-0 rounded-full bg-gradient-to-r from-emerald-500 to-indigo-500 blur-md opacity-50 animate-pulse"></span>
+
     <div class="relative z-10">
       @if (chatOpen()) {
-        <mat-icon class="scale-110">keyboard_arrow_down</mat-icon>
+      <mat-icon class="scale-110">keyboard_arrow_down</mat-icon>
       } @else {
-        <mat-icon class="scale-110">chat</mat-icon>
+      <mat-icon class="scale-110">chat</mat-icon>
       }
     </div>
 
     <!-- Active online badge dot marker -->
     @if (!chatOpen()) {
-      <span class="absolute top-0 right-0 h-3 w-3 rounded-full bg-emerald-400 border-2 border-gray-950 animate-ping"></span>
-      <span class="absolute top-0 right-0 h-3 w-3 rounded-full bg-emerald-400 border-2 border-gray-950"></span>
+    <span
+      class="absolute top-0 right-0 h-3 w-3 rounded-full bg-emerald-400 border-2 border-gray-950 animate-ping"></span>
+    <span class="absolute top-0 right-0 h-3 w-3 rounded-full bg-emerald-400 border-2 border-gray-950"></span>
     }
   </button>
 

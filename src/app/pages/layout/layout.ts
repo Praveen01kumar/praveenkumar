@@ -1,13 +1,4 @@
-import { 
-  ChangeDetectionStrategy, 
-  Component, 
-  ElementRef, 
-  OnInit, 
-  ViewChild, 
-  effect, 
-  inject, 
-  signal 
-} from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, OnInit, ViewChild, effect, inject, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { MatIconModule } from '@angular/material/icon';
@@ -23,14 +14,7 @@ interface ChatMessage {
 @Component({
   changeDetection: ChangeDetectionStrategy.OnPush,
   selector: 'app-layout',
-  imports: [
-    CommonModule, 
-    ReactiveFormsModule, 
-    MatIconModule, 
-    RouterOutlet, 
-    RouterLink, 
-    RouterLinkActive
-  ],
+  imports: [CommonModule, ReactiveFormsModule, MatIconModule, RouterOutlet, RouterLink, RouterLinkActive],
   templateUrl: './layout.html',
   styleUrls: ['./layout.css']
 })
@@ -164,7 +148,7 @@ export class Layout implements OnInit {
       }
 
       const data = await response.json();
-      
+
       this.chatMessages.update(msgs => [
         ...msgs,
         {

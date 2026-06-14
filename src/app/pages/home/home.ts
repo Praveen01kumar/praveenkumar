@@ -20,6 +20,92 @@ export class Home implements OnInit {
   portfolioData = PORTFOLIO_DATA;
   dev = PORTFOLIO_DATA.developer;
   socials = PORTFOLIO_DATA.socials;
+  services = [
+  {
+    id: 1,
+    icon: 'web',
+    title: 'Angular Development',
+    description:
+      'Crafting dynamic, scalable and responsive Angular applications with clean architecture and exceptional user experience.'
+  },
+  {
+    id: 2,
+    icon: 'brush',
+    title: 'UI/UX Designing',
+    description:
+      'Designing modern and intuitive interfaces using Angular Material, PrimeNG, Bootstrap and Tailwind CSS.'
+  },
+  {
+    id: 3,
+    icon: 'palette',
+    title: 'Custom Styling',
+    description:
+      'Building unique visual identities through advanced CSS, SCSS, animations and custom design systems.'
+  },
+  {
+    id: 4,
+    icon: 'bar_chart',
+    title: 'Data Visualization',
+    description:
+      'Creating insightful dashboards using Chart.js, Highcharts and other visualization libraries.'
+  },
+  {
+    id: 5,
+    icon: 'dns',
+    title: 'Node.js & Express',
+    description:
+      'Developing secure and high-performance backend services with Node.js and Express.js.'
+  },
+  {
+    id: 6,
+    icon: 'storage',
+    title: 'Database Management',
+    description:
+      'Designing and managing MySQL, MongoDB, Sequelize and TypeORM based data solutions.'
+  },
+  {
+    id: 7,
+    icon: 'api',
+    title: 'API Development',
+    description:
+      'Building scalable REST APIs and backend integrations for seamless communication between systems.'
+  },
+  {
+    id: 8,
+    icon: 'devices',
+    title: 'Web Applications',
+    description:
+      'Developing tailor-made business applications with Angular, Node.js and cloud-ready architecture.'
+  },
+  {
+    id: 9,
+    icon: 'person',
+    title: 'Portfolio Websites',
+    description:
+      'Creating modern portfolio websites that highlight personal brands, projects and achievements.'
+  },
+  {
+    id: 10,
+    icon: 'shopping_cart',
+    title: 'E-Commerce Solutions',
+    description:
+      'Building scalable online stores with secure payments, product management and optimized performance.'
+  },
+  {
+    id: 11,
+    icon: 'school',
+    title: 'E-Learning Solutions',
+    description:
+      'Developing interactive learning platforms with course management and student engagement features.'
+  },
+  {
+    id: 12,
+    icon: 'hub',
+    title: 'Real-Time Applications',
+    description:
+      'Implementing WebSockets and Socket.IO powered systems for live updates and collaboration.'
+  }
+];
 
   typingTitle = signal<string>('Angular Developer');
   
@@ -81,7 +167,7 @@ export class Home implements OnInit {
 
   // Stats counting effects
   private startCounters() {
-    const limits = { exp: 4, projects: 32, tech: 15, ai: 12 };
+    const limits = { exp: 4, projects: 15, tech: 32, ai: 3 };
     
     // Animate exp
     let curExp = 0;

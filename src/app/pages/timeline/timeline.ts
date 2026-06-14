@@ -25,7 +25,7 @@ export class Timeline {
   timelineFilters = [
     { id: 'all', label: 'All Milestones', icon: 'all_inclusive' },
     { id: 'work', label: 'Work Experience', icon: 'business_center' },
-    { id: 'milestone', label: 'Milestones & Labs', icon: 'star' },
+    // { id: 'milestone', label: 'Milestones & Labs', icon: 'star' },
     { id: 'education', label: 'Education & Honors', icon: 'school' }
   ];
 

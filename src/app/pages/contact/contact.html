@@ -5,12 +5,13 @@
       Trusted by <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">Collaborators</span>
     </h2>
     <p class="text-gray-400 text-sm">
-      Client feedback appreciating Praveen's agile deployment capabilities, clean structure standards, and responsive system updates.
+      Client feedback appreciating Praveen's agile deployment capabilities, clean structure standards, and responsive
+      system updates.
     </p>
   </div>
 
   <!-- Slide Carousel Wrapper -->
-  <div class="relative max-w-3xl mx-auto rounded-3xl glass-card p-8 sm:p-12 overflow-hidden shadow-2xl">
+  <div class="relative max-w-3xl mx-auto rounded-3xl glass-card p-6 sm:p-12 overflow-hidden shadow-2xl">
     <!-- Background Quotes Emblem -->
     <span class="absolute right-8 top-4 font-serif text-[180px] text-white/5 select-none leading-none">“</span>
 
@@ -19,60 +20,60 @@
       <p class="text-gray-300 text-sm sm:text-base italic leading-relaxed">
         "{{ testimonials[testimonialIndex()].feedback }}"
       </p>
-
-      <!-- Client profile details -->
-      <div class="flex items-center space-x-4 pt-4 border-t border-white/5">
-        <img 
-          [src]="testimonials[testimonialIndex()].avatar" 
-          [alt]="testimonials[testimonialIndex()].name" 
-          referrerpolicy="no-referrer"
-          class="h-12 w-12 rounded-full object-cover border border-emerald-500/30 bg-emerald-500/5 shadow-md"
-        />
-        <div>
-          <h4 class="font-display font-bold text-sm text-white">{{ testimonials[testimonialIndex()].name }}</h4>
-          <span class="text-[11px] text-emerald-400 font-mono">{{ testimonials[testimonialIndex()].position }}, <span class="text-gray-400">{{ testimonials[testimonialIndex()].company }}</span></span>
-        </div>
-      </div>
     </div>
 
-    <!-- Navigation Arrows Panel -->
-    <div class="absolute bottom-8 right-8 flex space-x-2">
-      <button 
-        (click)="prevTestimonial()" 
-        class="p-2.5 rounded-xl border border-white/5 bg-white/5 text-gray-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
-        title="Previous Testimonial">
-        <mat-icon class="scale-90">arrow_back</mat-icon>
-      </button>
-      <button 
-        (click)="nextTestimonial()" 
-        class="p-2.5 rounded-xl border border-white/5 bg-white/5 text-gray-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
-        title="Next Testimonial">
-        <mat-icon class="scale-90">arrow_forward</mat-icon>
-      </button>
+    <div class="flex items-center justify-between border-t border-white/5 mt-4">
+      <!-- Client profile details -->
+      <div class="flex items-center space-x-4 pt-4 border-t border-white/5">
+        <img [src]="testimonials[testimonialIndex()].avatar" [alt]="testimonials[testimonialIndex()].name"
+          referrerpolicy="no-referrer"
+          class="h-12 w-12 rounded-full object-cover border border-emerald-500/30 bg-emerald-500/5 shadow-md" />
+        <div>
+          <h4 class="font-display font-bold text-sm text-white">{{ testimonials[testimonialIndex()].name }}</h4>
+          <span class="text-[11px] text-emerald-400 font-mono">{{ testimonials[testimonialIndex()].position }}, <span
+              class="text-gray-400">{{ testimonials[testimonialIndex()].company }}</span></span>
+        </div>
+      </div>
+
+      <!-- Navigation Arrows Panel -->
+      <div class="flex space-x-2">
+        <button (click)="prevTestimonial()"
+          class="w-10 h-10 p-2 rounded-xl border border-white/5 bg-white/5 text-gray-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
+          title="Previous Testimonial">
+          <mat-icon class="scale-90">arrow_back</mat-icon>
+        </button>
+        <button (click)="nextTestimonial()"
+          class="w-10 h-10 p-2 rounded-xl border border-white/5 bg-white/5 text-gray-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
+          title="Next Testimonial">
+          <mat-icon class="scale-90">arrow_forward</mat-icon>
+        </button>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- Complete Contact Section with Interactive Elements -->
-<section id="contact" class="py-16 bg-gradient-to-t from-gray-950 to-gray-900 border-t border-b border-white/5 z-10 relative">
+<section id="contact"
+  class="py-16 bg-gradient-to-t from-gray-950 to-gray-900 border-t border-b border-white/5 z-10 relative">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    
+
     <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
       <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
         Initiate <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">Connection</span>
       </h2>
       <p class="text-gray-400 text-sm">
-        Coordinate call schedules via Calendly, trigger direct emails, or consult the automatic AI Assistant representing Praveen's resume.
+        Coordinate call schedules via Calendly, trigger direct emails, or consult the automatic AI Assistant
+        representing Praveen's resume.
       </p>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch max-w-6xl mx-auto">
-      
+
       <!-- Interactive Information Cards Grid -->
       <div class="lg:col-span-5 space-y-8 flex flex-col justify-between">
         <div class="space-y-6">
           <h3 class="font-display font-bold text-2xl text-white">Contact Parameters</h3>
-          
+
           <div class="space-y-4">
             <!-- Location item -->
             <div class="flex items-start space-x-4 p-4 rounded-xl glass-card">
@@ -91,8 +92,10 @@
                 <mat-icon>email</mat-icon>
               </div>
               <div>
-                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">E-Mail Address:</h4>
-                <a href="mailto:praveenbgp6@gmail.com" class="text-sm text-gray-100 font-medium hover:text-emerald-400 transition-colors">praveenbgp6&#64;gmail.com</a>
+                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">E-Mail Address:
+                </h4>
+                <a href="mailto:praveenbgp6@gmail.com"
+                  class="text-sm text-gray-100 font-medium hover:text-emerald-400 transition-colors">praveenbgp6&#64;gmail.com</a>
               </div>
             </div>
 
@@ -102,8 +105,10 @@
                 <mat-icon>calendar_today</mat-icon>
               </div>
               <div>
-                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">Schedule Sync Meeting:</h4>
-                <a [href]="dev.calendlyPlaceholder" target="_blank" class="text-sm text-emerald-400 hover:text-emerald-300 font-medium flex items-center space-x-1">
+                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">Schedule Sync
+                  Meeting:</h4>
+                <a [href]="dev.calendlyPlaceholder" target="_blank"
+                  class="text-sm text-emerald-400 hover:text-emerald-300 font-medium flex items-center space-x-1">
                   <span>calendly.com/praveen-kumar</span>
                   <mat-icon class="!text-xs h-3 w-3 leading-none">launch</mat-icon>
                 </a>
@@ -119,11 +124,13 @@
             <span>grid_index: IND.BLR</span>
             <span>12.9716° N, 77.5946° E</span>
           </div>
-          
+
           <div class="relative z-10 text-center space-y-2 py-4">
             <span class="inline-flex h-3 w-3 rounded-full bg-emerald-500 animate-ping absolute -top-1 left-12"></span>
-            <span class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-mono text-[10px]">Active Hub Location</span>
-            <p class="text-[11px] text-gray-400 font-sans">Praveen operates hybrid/remote from Bengaluru, India.</p>
+            <span
+              class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-mono text-[10px]">Active
+              Hub Location</span>
+            <p class="text-[11px] text-gray-400 font-sans">Praveen operates hybrid/remote from Mohali, Punjab, India.</p>
           </div>
 
           <div class="relative z-10 flex justify-between text-[8px] font-mono text-gray-600">
@@ -139,100 +146,90 @@
           <h3 class="font-display font-bold text-2xl text-white">Coordinate Inquiries</h3>
 
           @if (contactFormSubmitted()) {
-            <!-- Success State -->
-            <div class="text-center py-10 space-y-4">
-              <div class="h-16 w-16 rounded-full bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center mx-auto text-emerald-400">
-                <mat-icon class="scale-150">check</mat-icon>
-              </div>
-              <div class="space-y-1">
-                <h4 class="font-display font-medium text-lg text-white">Transmission Recorded!</h4>
-                <p class="text-xs text-gray-400 max-w-sm mx-auto font-sans">Thank you for connecting with Praveen. His AI Assistant has cataloged your inquiry, and he will reply shortly!</p>
-              </div>
-              <button 
-                (click)="resetContactState()"
-                class="px-5 py-2 text-xs font-semibold text-white bg-white/5 hover:bg-white/10 border border-white/15 rounded-xl transition-all cursor-pointer">
-                Send Another Message
-              </button>
+          <!-- Success State -->
+          <div class="text-center py-10 space-y-4">
+            <div
+              class="h-16 w-16 rounded-full bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center mx-auto text-emerald-400">
+              <mat-icon class="scale-150">check</mat-icon>
             </div>
+            <div class="space-y-1">
+              <h4 class="font-display font-medium text-lg text-white">Transmission Recorded!</h4>
+              <p class="text-xs text-gray-400 max-w-sm mx-auto font-sans">Thank you for connecting with Praveen. His AI
+                Assistant has cataloged your inquiry, and he will reply shortly!</p>
+            </div>
+            <button (click)="resetContactState()"
+              class="px-5 py-2 text-xs font-semibold text-white bg-white/5 hover:bg-white/10 border border-white/15 rounded-xl transition-all cursor-pointer">
+              Send Another Message
+            </button>
+          </div>
           } @else {
-            <!-- Standard Form -->
-            <form [formGroup]="contactForm" (ngSubmit)="submitContact()" class="space-y-4">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <!-- Name field -->
-                <div class="space-y-1.5 font-mono">
-                  <label for="form_name" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Full Name:</label>
-                  <input 
-                    type="text" 
-                    id="form_name"
-                    formControlName="name" 
-                    placeholder="e.g. John Doe" 
-                    class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" 
-                  />
-                  @if (contactForm.get('name')?.touched && contactForm.get('name')?.invalid) {
-                    <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid name (min 2 chars)</span>
-                  }
-                </div>
-
-                <!-- Email field -->
-                <div class="space-y-1.5 font-mono">
-                  <label for="form_email" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Email Address:</label>
-                  <input 
-                    type="email" 
-                    id="form_email"
-                    formControlName="email" 
-                    placeholder="e.g. jdoe@apex.com" 
-                    class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" 
-                  />
-                  @if (contactForm.get('email')?.touched && contactForm.get('email')?.invalid) {
-                    <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid email address</span>
-                  }
-                </div>
-              </div>
-
-              <!-- Subject field -->
+          <!-- Standard Form -->
+          <form [formGroup]="contactForm" (ngSubmit)="submitContact()" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Name field -->
               <div class="space-y-1.5 font-mono">
-                <label for="form_subject" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Subject / Topic:</label>
-                <input 
-                  type="text" 
-                  id="form_subject"
-                  formControlName="subject" 
-                  placeholder="e.g. Project Consultation Inquiry" 
-                  class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" 
-                />
-                @if (contactForm.get('subject')?.touched && contactForm.get('subject')?.invalid) {
-                  <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid subject topic (min 5 chars)</span>
+                <label for="form_name" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Full
+                  Name:</label>
+                <input type="text" id="form_name" formControlName="name" placeholder="e.g. John Doe"
+                  class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" />
+                @if (contactForm.get('name')?.touched && contactForm.get('name')?.invalid) {
+                <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid name (min 2
+                  chars)</span>
                 }
               </div>
 
-              <!-- Message flow field -->
+              <!-- Email field -->
               <div class="space-y-1.5 font-mono">
-                <label for="form_message" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Inquiry details / message payload:</label>
-                <textarea 
-                  id="form_message"
-                  formControlName="message" 
-                  rows="5"
-                  placeholder="Describe your project, roadmap, constraints, or schedule availability..." 
-                  class="w-full px-4 py-3 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200 leading-relaxed font-sans"
-                ></textarea>
-                @if (contactForm.get('message')?.touched && contactForm.get('message')?.invalid) {
-                  <span class="text-[10px] text-red-400 block font-medium font-sans">Please compile detailed instructions (min 15 chars)</span>
+                <label for="form_email" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Email
+                  Address:</label>
+                <input type="email" id="form_email" formControlName="email" placeholder="e.g. jdoe@apex.com"
+                  class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" />
+                @if (contactForm.get('email')?.touched && contactForm.get('email')?.invalid) {
+                <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid email
+                  address</span>
                 }
               </div>
+            </div>
 
-              <!-- Action Button Trigger -->
-              <button 
-                type="submit" 
-                [disabled]="contactFormSending()"
-                class="w-full flex items-center justify-center space-x-2 px-6 py-3 font-semibold text-white bg-emerald-500 rounded-xl hover:bg-emerald-600 disabled:opacity-50 transition-all focus:outline-none shadow-lg shadow-emerald-500/10 cursor-pointer">
-                @if (contactFormSending()) {
-                  <mat-icon class="animate-spin text-sm mr-1">hourglass_empty</mat-icon>
-                  <span>Establishing Socket...</span>
-                } @else {
-                  <span>Transmit Message</span>
-                  <mat-icon>send</mat-icon>
-                }
-              </button>
-            </form>
+            <!-- Subject field -->
+            <div class="space-y-1.5 font-mono">
+              <label for="form_subject"
+                class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Subject / Topic:</label>
+              <input type="text" id="form_subject" formControlName="subject"
+                placeholder="e.g. Project Consultation Inquiry"
+                class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" />
+              @if (contactForm.get('subject')?.touched && contactForm.get('subject')?.invalid) {
+              <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid subject topic (min
+                5 chars)</span>
+              }
+            </div>
+
+            <!-- Message flow field -->
+            <div class="space-y-1.5 font-mono">
+              <label for="form_message"
+                class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Inquiry details / message
+                payload:</label>
+              <textarea id="form_message" formControlName="message" rows="5"
+                placeholder="Describe your project, roadmap, constraints, or schedule availability..."
+                class="w-full px-4 py-3 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200 leading-relaxed font-sans"></textarea>
+              @if (contactForm.get('message')?.touched && contactForm.get('message')?.invalid) {
+              <span class="text-[10px] text-red-400 block font-medium font-sans">Please compile detailed instructions
+                (min 15 chars)</span>
+              }
+            </div>
+
+            <!-- Action Button Trigger -->
+            <button type="submit" [disabled]="contactFormSending()"
+              class="w-full flex items-center justify-center space-x-2 px-6 py-3 font-semibold text-white bg-emerald-500 rounded-xl hover:bg-emerald-600 disabled:opacity-50 transition-all focus:outline-none shadow-lg shadow-emerald-500/10 cursor-pointer">
+              @if (contactFormSending()) {
+              <mat-icon class="animate-spin text-sm mr-1">hourglass_empty</mat-icon>
+              <span>Establishing Socket...</span>
+              } @else {
+              <span>Transmit Message</span>
+              <mat-icon>send</mat-icon>
+              }
+            </button>
+          </form>
           }
 
         </div>

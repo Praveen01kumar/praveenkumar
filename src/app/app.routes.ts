@@ -32,7 +32,11 @@ export const routes: Routes = [
       {
         path: 'contact',
         loadComponent: () => import('./pages/contact/contact').then((m) => m.Contact)
-      }
+      },
+      {
+        path: 'case-studies',
+        loadComponent: () => import('./pages/case-studies/case-studies').then((m) => m.CaseStudies)
+      },
     ]
   },
   {

@@ -18,7 +18,7 @@ export class BlogDetail {
 
   // Dynamic content configuration to avoid static string hardcoding in templates
   uiStrings = {
-    backToList: 'Back to Articles',
+    backToList: 'Back to blogs',
     shareText: 'Share Article',
     relatedHeading: 'Related',
     relatedAccent: 'Insights',
@@ -26,7 +26,7 @@ export class BlogDetail {
     readMoreBtn: 'Read Full Post',
     notFoundHeading: 'Article Not Found',
     notFoundDescription: 'The requested technical insight could not be retrieved from the server database.',
-    notFoundAction: 'Explore Portfolio Articles'
+    notFoundAction: 'Explore Portfolio Blogs'
   };
 
   // Modern state tracking with Angular signals
@@ -75,7 +75,7 @@ export class BlogDetail {
   });
 
   // Compute neighboring posts for section suggestions
-  relatedArticles = computed(() => {
+  relatedBlogs = computed(() => {
     const activePost = this.article();
     if (!activePost) return [];
     return PORTFOLIO_DATA.blog

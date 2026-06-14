@@ -58,7 +58,7 @@ app.post('/api/chat', async (req, res): Promise<void> => {
         "projects": "Praveen has engineered several impressive full-stack products, including:\n1. **AI SaaS Analytics Dashboard**: High-resolution charts, weekly PDFs, built with Angular & D3.js.\n2. **Enterprise AI Chatbot Engine**: Custom text ingestion parsing using Express & RAG configurations.\n3. **Event Stream Visualizer**: Interactive live nodes dashboard with 60 FPS plotting dynamics.",
         "skills": "Praveen is a master of the modern web stack. His expertise includes:\n- **Frontend**: Angular (Signals, Zoneless, SSR), TypeScript, Tailwind CSS, SCSS\n- **Backend**: Node.js, Express, GraphQL, REST APIs\n- **Databases**: MongoDB, PostgreSQL, SQL\n- **Cloud & DevOps**: AWS, Azure, Git, GitHub Actions\n- **AI**: Gemini/OpenAI SDK integrations, RAG applications, Prompt Engineering",
         "experience": "Praveen has 4 years of robust experience in SaaS and AI architectures:\n- **Lead Full Stack Engineer** at *CognitiveFlow Solutions* (2024 - Present): Leading Angular and Node microservices building, mentored dev team.\n- **Software Developer** at *SaaSForge Technologies* (2022 - 2024): Migrated legacy web modules to Standalone components, designed optimized GraphQL.",
-        "summary": "Praveen Kumar is a Bengaluru-based Full Stack Software Developer with 4 years of experience. He specializes in designing modern Angular frontends, robust Node/Express backends, and beautiful AI integrations. He is highly capable of developing secure, production-ready SaaS workspaces.",
+        "summary": "Praveen Kumar is a Mohali, Punjab-based Full Stack Software Developer with 4 years of experience. He specializes in designing modern Angular frontends, robust Node/Express backends, and beautiful AI integrations. He is highly capable of developing secure, production-ready SaaS workspaces.",
         "saas": "Absolutely. Praveen is expert at building web applications. He has built analytics dashboards, admin panels, headless CMS systems, and custom chatbot widgets. He focuses on responsive layouts, fast loading metrics, and fully accessible template flows.",
         "ai": "Praveen has extensive experience with AI technologies: he integrates Gemini and OpenAI APIs, designs RAG architectures, builds custom prompt pipelines, and automates server task chains."
       };
@@ -81,7 +81,7 @@ app.post('/api/chat', async (req, res): Promise<void> => {
     const systemPrompt = `You are a sophisticated AI Virtual Assistant representing Praveen Kumar, an elite Full Stack Software Developer & AI Integration Specialist with 4 years of experience. Your task is to answer inquiries about Praveen with confidence, elegance, and accuracy.
 
 Praveen's Core Professional Profile:
-- Name: Praveen Kumar (Full Stack Engineer & AI Specialist, Location: Bengaluru, India).
+- Name: Praveen Kumar (Full Stack Engineer & AI Specialist, Location: Mohali, Punjab, India).
 - Experience: 4 years designing full stack architectures.
 - Major Strengths: High-performance Angular client application flow, modern reactive patterns (Signals), zoneless setups, Angular SSR, scalable Node/Express middleware microservices, type-safe generic GraphQL models, and enterprise database queries (MongoDB & SQL), cloud execution on AWS/Azure, AI integrations (Gemini SDK/OpenAI APIs, Agentic chains, Prompt templates, RAG integration).
 - Highlight Projects:

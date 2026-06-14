@@ -1,6 +1,6 @@
 {
-  "name": "Praveen Kumar Portfolio & AI Assistant",
-  "description": "A modern, premium developer portfolio featuring extensive Angular standalone sections, interactive case filters, responsive custom SVG charts, and an autonomous AI chatbot represented by Gemini.",
+  "name": "Praveen Kumar Portfolio",
+  "description": "A modern, premium developer portfolio featuring extensive Angular standalone sections, interactive case filters, responsive custom SVG charts",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

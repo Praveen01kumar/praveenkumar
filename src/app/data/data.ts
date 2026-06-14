@@ -170,14 +170,14 @@ export const PORTFOLIO_DATA: PortfolioData = {
     firstName: "Praveen",
     lastName: "Kumar",
     fullName: "Praveen Kumar",
-    title: "Full Stack Developer & AI Integration Specialist",
+    title: "Angular Developer | Full Stack Developer",
     yearsOfExperience: 4,
-    tagline: "Engineering state-of-the-art Angular user interfaces & AI-native server backends.",
+    tagline: "Building scalable Angular applications and full-stack solutions.",
     bio: "I am a skilled Full Stack Engineer with 4 years of solid commercial experience. I build highly responsive, accessible web applications and orchestrate production-ready AI services. Specializing in Angular clean architecture, resilient Node/Express backends, and sophisticated agent integrations, I create high-performance user experiences that turn complex problems into clear, scalable code.",
     accentGradients: "from-emerald-400 to-indigo-500",
     resumeUrl: "#resume",
-    avatarUrl: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
-    location: "Bengaluru, India",
+    avatarUrl: "assets/banner.jpg",
+    location: "Mohali, Punjab, India",
     calendlyPlaceholder: "https://calendly.com/praveen-kumar"
   },
   navigation: [
@@ -185,178 +185,641 @@ export const PORTFOLIO_DATA: PortfolioData = {
     { id: "skills", label: "Skills", anchor: "skills" },
     { id: "projects", label: "Projects", anchor: "projects" },
     { id: "timeline", label: "Timeline", anchor: "timeline" },
-    { id: "blog", label: "Articles", anchor: "blog" },
+    { id: "blog", label: "Blog", anchor: "blog" },
     { id: "contact", label: "Connect", anchor: "contact" }
   ],
   socials: [
-    { id: "github", name: "GitHub", icon: "code", url: "https://github.com/praveen" },
-    { id: "linkedin", name: "LinkedIn", icon: "link", url: "https://linkedin.com/in/praveen" },
-    { id: "twitter", name: "Twitter/X", icon: "launch", url: "https://twitter.com/praveen" },
-    { id: "email", name: "Email", icon: "email", url: "mailto:praveenbgp6@gmail.com" }
+    { id: "github", name: "GitHub", icon: "code", url: "https://github.com/Praveen01kumar" },
+    { id: "linkedin", name: "LinkedIn", icon: "link", url: "https://linkedin.com/in/praveen101kumar" },
+    { id: "email", name: "Email", icon: "email", url: "mailto:praveenbgp6@gmail.com" },
+    { id: "instagram", name: "Instagram", icon: "photo_camera", url: "https://www.instagram.com/praveen4714kumar" },
+    { id: "facebook", name: "Facebook", icon: "facebook", url: "https://www.facebook.com/profile.php?id=100016012621679" },
   ],
   counters: [
-    { id: "exp", value: 4, suffix: "+", label: "Years Experience", description: "Focused on high-performance web products" },
+    { id: "exp", value: 4, suffix: "+", label: "Years Experience", description: "Professional software development" },
     { id: "projects", value: 32, suffix: "", label: "Projects Completed", description: "SaaS dashboards, AI tools, CMS platforms" },
     { id: "techs", value: 15, suffix: "+", label: "Core Technologies", description: "Robust full-stack frameworks & databases" },
     { id: "ai", value: 12, suffix: "", label: "AI Integrations", description: "LLMs, RAG apps, agents, fine-tunes" }
   ],
   skills: [
     {
-      id: "frontend",
-      title: "Frontend Development",
-      description: "Crafting modular, accessible and highly interactive client applications.",
-      items: [
-        { name: "Angular (Signals & SSR)", level: 95, icon: "web", description: "Expertise in reactive states, zoneless architecture, lazy strategies, and SSR." },
-        { name: "TypeScript", level: 92, icon: "shield", description: "Type-safe robust coding with strict configurations and generic patterns." },
-        { name: "JavaScript (ESNext)", level: 94, icon: "bolt", description: "Advanced patterns, closures, event queues, and asynchronous processing." },
-        { name: "Tailwind CSS", level: 90, icon: "palette", description: "Utility-first clean design tokens and modern theme configurations." },
-        { name: "SCSS / CSS Modules", level: 88, icon: "brush", description: "Structured variables, nested syntax, standard mixins, and transitions." }
+      "id": "frontend",
+      "title": "Frontend Engineering",
+      "description": "Building scalable, responsive, and enterprise-grade web applications.",
+      "items": [
+        {
+          "name": "Angular",
+          "level": 95,
+          "icon": "web",
+          "description": "Standalone Architecture, Signals, SSR, Routing, Forms, Performance Optimization, and Enterprise Application Development."
+        },
+        {
+          "name": "TypeScript",
+          "level": 94,
+          "icon": "shield",
+          "description": "Advanced Types, Generics, Decorators, Utility Types, and Large-Scale Application Development."
+        },
+        {
+          "name": "JavaScript (ESNext)",
+          "level": 92,
+          "icon": "bolt",
+          "description": "Modern JavaScript Features, Async Programming, Event Loop, and Performance Optimization."
+        },
+        {
+          "name": "RxJS",
+          "level": 92,
+          "icon": "sync",
+          "description": "Reactive Programming, State Management, Streams, and Complex Data Flows."
+        },
+        {
+          "name": "NgRx",
+          "level": 88,
+          "icon": "account_tree",
+          "description": "Store Management, Effects, Selectors, Entity Management, and Enterprise State Architecture."
+        },
+        {
+          "name": "HTML5",
+          "level": 95,
+          "icon": "html",
+          "description": "Semantic Markup, Accessibility, SEO, and Modern Web Standards."
+        },
+        {
+          "name": "CSS3 / SCSS",
+          "level": 92,
+          "icon": "style",
+          "description": "Responsive Design, Animations, Design Systems, and Maintainable Styling."
+        }
       ]
     },
     {
-      id: "backend",
-      title: "Backend Development",
-      description: "Building production-grade servers, APIs, and microservices.",
-      items: [
-        { name: "Node.js", level: 90, icon: "dns", description: "Asynchronous runtime, event streams, performance optimization, and file routing." },
-        { name: "Express.js", level: 89, icon: "router", description: "REST APIs, security middleware, server-side renderers, and stateful ports." },
-        { name: "GraphQL", level: 84, icon: "api", description: "Schema definition language, custom resolvers, data loaders, and federation." },
-        { name: "REST APIs", level: 93, icon: "settings_ethernet", description: "Idempotent endpoints, status payloads, strict contract designs, and caching." }
+      "id": "ui_ecosystem",
+      "title": "UI Libraries & Design Systems",
+      "description": "Enterprise UI frameworks and component ecosystems.",
+      "items": [
+        {
+          "name": "Angular Material",
+          "level": 92,
+          "icon": "dashboard",
+          "description": "Material Design, Accessibility, Theming, and Enterprise Components."
+        },
+        {
+          "name": "PrimeNG",
+          "level": 90,
+          "icon": "widgets",
+          "description": "Enterprise Components, Data Tables, Forms, Dialogs, and Dashboards."
+        },
+        {
+          "name": "Bootstrap",
+          "level": 90,
+          "icon": "view_quilt",
+          "description": "Responsive Layouts, Utility Classes, and Rapid Development."
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": 92,
+          "icon": "palette",
+          "description": "Utility-First Development, Design Tokens, and Responsive UI."
+        },
+        {
+          "name": "Syncfusion EJ2",
+          "level": 88,
+          "icon": "grid_view",
+          "description": "Enterprise Grids, Schedulers, Charts, Document Viewers, and Data Components."
+        }
       ]
     },
     {
-      id: "database",
-      title: "Database Solutions",
-      description: "Designing high-availability schemas and fast queries.",
-      items: [
-        { name: "MongoDB", level: 86, icon: "storage", description: "Document aggregates, modeling, indexing strategies, and transactional queries." },
-        { name: "SQL (PostgreSQL / MySQL)", level: 85, icon: "table_rows", description: "Relational constraints, joins, CTEs, security roles, and optimized indexing." }
+      "id": "data_visualization",
+      "title": "Data Visualization & Analytics",
+      "description": "Building data-intensive dashboards and reporting systems.",
+      "items": [
+        {
+          "name": "AG Grid",
+          "level": 92,
+          "icon": "table_rows",
+          "description": "Enterprise Data Grids, Virtualization, Server-Side Models, and Custom Renderers."
+        },
+        {
+          "name": "Highcharts",
+          "level": 90,
+          "icon": "show_chart",
+          "description": "Interactive Dashboards, Reporting, Analytics, and Drill-Down Charts."
+        },
+        {
+          "name": "Chart.js",
+          "level": 88,
+          "icon": "bar_chart",
+          "description": "Custom Visualizations, Responsive Charts, and Analytics Dashboards."
+        },
+        {
+          "name": "JSON",
+          "level": 95,
+          "icon": "data_object",
+          "description": "Data Structures, API Contracts, and Configuration Management."
+        }
       ]
     },
     {
-      id: "cloud_devops",
-      title: "Cloud & DevOps",
-      description: "Deploying high-availability infrastructure and continuous integration.",
-      items: [
-        { name: "AWS", level: 82, icon: "cloud", description: "S3, EC2, Lambda serverless, CloudFront distributions, and IAM protocols." },
-        { name: "Azure", level: 78, icon: "cloud_queue", description: "Web Apps, Azure Functions, Key Vault, and resources coordination." },
-        { name: "Git & Actions", level: 91, icon: "alt_route", description: "Branching protocols, pull requests reviews, automate tests runners, and lint pipelines." }
+      "id": "web_standards",
+      "title": "Web Standards & Performance",
+      "description": "Building accessible, SEO-friendly, and high-performance web applications.",
+      "items": [
+        {
+          "name": "Accessibility (WCAG)",
+          "level": 90,
+          "icon": "accessibility",
+          "description": "WCAG compliance, ARIA attributes, screen reader support, semantic HTML, and inclusive user experiences."
+        },
+        {
+          "name": "Keyboard Navigation",
+          "level": 92,
+          "icon": "keyboard",
+          "description": "Tab navigation, focus management, focus trapping, keyboard shortcuts, and accessible component interactions."
+        },
+        {
+          "name": "Technical SEO",
+          "level": 88,
+          "icon": "travel_explore",
+          "description": "Meta tags, structured data, canonical URLs, sitemap generation, SSR, and Core Web Vitals optimization."
+        },
+        {
+          "name": "Angular Routing",
+          "level": 94,
+          "icon": "route",
+          "description": "Lazy loading, route guards, resolvers, deep linking, nested routing, and navigation architecture."
+        },
+        {
+          "name": "Web Performance",
+          "level": 90,
+          "icon": "speed",
+          "description": "Bundle optimization, lazy loading, code splitting, rendering optimization, and Core Web Vitals improvements."
+        }
       ]
     },
     {
-      id: "ai",
-      title: "AI Integration",
-      description: "Developing intelligent client interfaces and auto-reasoning modules.",
-      items: [
-        { name: "OpenAI / Gemini SDKs", level: 94, icon: "psychology", description: "Multi-modal model prompting, streaming chunk feeds, temperature, and token optimization." },
-        { name: "AI Chatbot Systems", level: 92, icon: "chat", description: "Conversational history managers, streaming message builders, and UI indicators." },
-        { name: "Prompt Engineering", level: 90, icon: "architecture", description: "Few-shot templates, XML delimiters, system directives, and strict schema bindings." },
-        { name: "AI Workflow Automation", level: 88, icon: "flowchart", description: "Agent chains, autonomous function callers, and model task pipelines." }
+      "id": "backend",
+      "title": "Backend & API Development",
+      "description": "Building scalable APIs, integrations, and backend services.",
+      "items": [
+        {
+          "name": "Node.js",
+          "level": 88,
+          "icon": "dns",
+          "description": "REST APIs, Event-Driven Systems, and Backend Development."
+        },
+        {
+          "name": "Express.js",
+          "level": 88,
+          "icon": "router",
+          "description": "Middleware Architecture, Authentication, and API Development."
+        },
+        {
+          "name": "NestJS",
+          "level": 82,
+          "icon": "hub",
+          "description": "Modular Architecture, Dependency Injection, and Enterprise Services."
+        },
+        {
+          "name": "REST APIs",
+          "level": 92,
+          "icon": "settings_ethernet",
+          "description": "API Design, Authentication, Versioning, and Integrations."
+        },
+        {
+          "name": "GraphQL & Apollo",
+          "level": 90,
+          "icon": "api",
+          "description": "Apollo Client, Schema Design, Queries, Mutations, and Optimized Data Fetching."
+        },
+        {
+          "name": ".NET API Integration",
+          "level": 88,
+          "icon": "integration_instructions",
+          "description": "Consuming Enterprise .NET REST and GraphQL APIs within Angular Applications."
+        },
+        {
+          "name": "WebSocket / SignalR",
+          "level": 86,
+          "icon": "hub",
+          "description": "Real-Time Communication, Notifications, Live Dashboards, and Event Streaming."
+        }
+      ]
+    },
+    {
+      "id": "database_cloud",
+      "title": "Database & Cloud Technologies",
+      "description": "Managing data persistence and cloud infrastructure.",
+      "items": [
+        {
+          "name": "MongoDB",
+          "level": 85,
+          "icon": "storage",
+          "description": "Document Databases, Aggregation Pipelines, and Indexing."
+        },
+        {
+          "name": "SQL",
+          "level": 88,
+          "icon": "database",
+          "description": "Complex Queries, Optimization, and Relational Database Design."
+        },
+        {
+          "name": "MySQL",
+          "level": 85,
+          "icon": "table_rows",
+          "description": "Schema Design, Stored Procedures, and Query Optimization."
+        },
+        {
+          "name": "Sequelize",
+          "level": 84,
+          "icon": "schema",
+          "description": "ORM, Associations, Migrations, and Data Modeling."
+        },
+        {
+          "name": "AWS",
+          "level": 80,
+          "icon": "cloud",
+          "description": "EC2, S3, IAM, CloudFront, and Deployment Workflows."
+        },
+        {
+          "name": "Azure",
+          "level": 78,
+          "icon": "cloud_queue",
+          "description": "App Services, Storage, Functions, and Cloud Hosting."
+        }
+      ]
+    },
+    {
+      "id": "ai_devops",
+      "title": "AI Integration & DevOps",
+      "description": "AI-powered solutions, automation, and development workflows.",
+      "items": [
+        {
+          "name": "OpenAI APIs",
+          "level": 92,
+          "icon": "psychology",
+          "description": "Assistants, Structured Outputs, Function Calling, Vision, and Streaming."
+        },
+        {
+          "name": "Google Gemini",
+          "level": 90,
+          "icon": "auto_awesome",
+          "description": "Multimodal AI, Tool Calling, Structured Responses, and AI Workflows."
+        },
+        {
+          "name": "AI Workflow Automation",
+          "level": 88,
+          "icon": "flowchart",
+          "description": "Agent Workflows, Business Process Automation, and AI Integrations."
+        },
+        {
+          "name": "Git",
+          "level": 92,
+          "icon": "alt_route",
+          "description": "Version Control, Branching Strategies, and Collaboration."
+        },
+        {
+          "name": "GitHub",
+          "level": 90,
+          "icon": "source",
+          "description": "Repositories, Pull Requests, CI/CD, and Code Reviews."
+        },
+        {
+          "name": "GitLab / Bitbucket",
+          "level": 85,
+          "icon": "integration_instructions",
+          "description": "Repository Management, Pipelines, and Team Collaboration."
+        }
       ]
     }
   ],
   projects: [
     {
-      id: "ai-saas-dashboard",
-      title: "AI SaaS Analytics Dashboard",
-      description: "A secure subscription-based analytical platform detailing multi-model agent workloads, token utilization charts, cost projections, and throughput metrics.",
-      category: "AI",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80",
-      tech: ["Angular", "TypeScript", "D3.js", "Express", "MongoDB", "Tailwind CSS"],
-      features: [
-        "Interactive cost-per-model metrics engine using vector paths",
-        "Automated PDF report generators compiling weekly model usage profiles",
-        "Custom authentication with strict permission scopes"
-      ],
-      githubUrl: "https://github.com/praveen/ai-saas-dashboard",
-      liveUrl: "https://example.com/ai-saas",
+      id: "osmos-crm",
+      title: "Osmos CRM",
+      description: "Enterprise Customer Relationship Management platform designed to streamline lead management, customer engagement, sales tracking, workflow automation, and business reporting through a centralized dashboard.",
+      category: "Enterprise Platforms",
+      image: "assets/projects/osmos.png",
+      tech: ["Angular", "TypeScript", "PrimeNG", "AG Grid", "Node.js", "Express.js", "MySQL", "Chart.js"],
+      features: ["Lead and customer lifecycle management", "Role-based access control and permissions", "Advanced reporting and analytics dashboards", "Workflow automation and task management", "Dynamic data grids with filtering and export functionality", "Customer communication and activity tracking"],
+      githubUrl: "",
+      liveUrl: "",
       featured: true,
-      metrics: "Reduced API response times by 35% using client-side cache layers"
+      metrics: "Enterprise-scale CRM platform serving multiple business operations"
     },
     {
-      id: "ai-chatbot-platform",
-      title: "Enterprise AI Chatbot Engine",
-      description: "A high-performance chatbot backend and customizable client widget allowing businesses to feed custom corporate handbooks for localized model responses.",
-      category: "AI",
-      image: "https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=600&q=80",
-      tech: ["Node.js", "Express", "Gemini API", "Tailwind CSS", "TypeScript"],
-      features: [
-        "Streaming response pipelines feeding real-time characters",
-        "Semantic search integrations sorting knowledge base articles",
-        "Interactive customizable dashboard for custom widget layouts"
-      ],
-      githubUrl: "https://github.com/praveen/ai-chatbot",
-      liveUrl: "https://example.com/ai-chat",
+      id: "parts-and-planes",
+      title: "Parts and Planes",
+      description: "Aviation inventory and procurement management platform focused on aircraft parts tracking, inventory control, supplier management, purchasing workflows, and operational reporting.",
+      category: "Enterprise Platforms",
+      image: "assets/projects/partsandplanes.png",
+      tech: ["Angular", "TypeScript", "AG Grid", "Bootstrap", "Node.js", "Express.js", "MySQL"],
+      features: ["Aircraft parts inventory management", "Purchase order and procurement workflows", "Vendor and supplier management", "Advanced search and filtering capabilities", "Inventory tracking and stock monitoring", "Operational and compliance reporting"],
+      githubUrl: "",
+      liveUrl: "",
       featured: true,
-      metrics: "Processes up to 10k messages daily with under 100ms latency"
+      metrics: "Large-scale aviation inventory management solution"
     },
     {
-      id: "enterprise-admin-panel",
-      title: "Adaptive Enterprise Admin Console",
-      description: "An administrative workspace managing complex resource profiles, granular active directories, nested permissions grids, and real-time security logs feeds.",
-      category: "Full Stack",
-      image: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=600&q=80",
-      tech: ["Angular", "Tailwind CSS", "RxJS", "PostgreSQL", "Node.js"],
-      features: [
-        "Optimized virtual scrolling table loading over 100k database entries",
-        "Dynamic multi-tenant authorization guards",
-        "Dark / Light theme custom layouts"
-      ],
-      githubUrl: "https://github.com/praveen/admin-console",
-      liveUrl: "https://example.com/admin-console",
-      featured: false,
-      metrics: "Decreased dashboard load time by 48%"
-    },
-    {
-      id: "realtime-analytics",
-      title: "Multi-User Event Stream Visualizer",
-      description: "A collaborative telemetry page showcasing real-time user click-paths, location heatmaps, heat tracking tracks, and active stream logs charts.",
-      category: "Analytics",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80",
-      tech: ["Angular", "D3.js", "TypeScript", "SCSS", "Express.js"],
-      features: [
-        "Dynamic node-mapping visualization canvas",
-        "Instant responsive widgets reacting to user stream segments",
-        "Aggregate summaries caching data structures periodically"
-      ],
-      githubUrl: "https://github.com/praveen/event-streams",
-      liveUrl: "https://example.com/telemetry",
+      id: "swipeby",
+      title: "Swipeby",
+      description: "Digital commerce and ordering platform enabling customers to discover businesses, place orders, manage payments, and improve overall customer engagement through a modern web experience.",
+      category: "Business & E-Commerce",
+      image: "assets/projects/swipeby.png",
+      tech: ["Angular", "TypeScript", "PrimeNG", "Node.js", "Express.js", "MongoDB"],
+      features: ["Online ordering and checkout workflows", "Business and customer management", "Responsive user experience", "Order tracking and status management", "Integrated payment workflows", "Customer engagement tools"],
+      githubUrl: "",
+      liveUrl: "",
       featured: true,
-      metrics: "Renders 60 FPS charts with parallel processing threads"
+      metrics: "Modern digital ordering and commerce platform"
     },
     {
-      id: "ai-resume-analyzer",
-      title: "Intelligent AI Resume Analyzer",
-      description: "An intuitive engine parsing resume PDFs, cross-referencing industry skill structures, scoring match criteria, and drafting optimization suggestions.",
-      category: "AI",
-      image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=600&q=80",
-      tech: ["Node.js", "Express", "Angular", "Tailwind CSS", "Gemini API"],
-      features: [
-        "Optical document flow mapping layout grids",
-        "Automated prompt-template pipeline reviewing alignment factors",
-        "Direct optimization suggestions builder with interactive tags and notes"
-      ],
-      githubUrl: "https://github.com/praveen/resume-analyzer",
-      liveUrl: "https://example.com/resume-score",
-      featured: false,
-      metrics: "Boosted client interview callbacks rate by 42% on pilot group"
+      id: "isils",
+      title: "ISILS",
+      description: "DNA and laboratory information management system designed to handle sample processing, laboratory workflows, result management, tracking, and operational reporting.",
+      category: "Healthcare & Life Sciences",
+      image: "assets/projects/isils.png",
+      tech: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Highcharts"],
+      features: ["DNA sample lifecycle tracking", "Laboratory workflow management", "Test result processing and reporting", "Operational analytics dashboards", "Data visualization and monitoring", "Secure record management"],
+      githubUrl: "",
+      liveUrl: "",
+      featured: true,
+      metrics: "Laboratory workflow automation and tracking system"
     },
     {
-      id: "graphql-cms",
-      title: "ScaleGraphQL Headless CMS",
-      description: "An API-first content pipeline platform featuring nested layout nodes, custom fields editors, instant draft staging, and localized translations catalogs.",
-      category: "Full Stack",
-      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80",
-      tech: ["Node.js", "GraphQL", "MongoDB", "Angular", "Tailwind CSS"],
-      features: [
-        "Custom query builder optimizing response payload dimensions",
-        "Flexible payload validation with schema version rules",
-        "Multi-language translation panels side-by-side editing"
-      ],
-      githubUrl: "https://github.com/praveen/graphql-cms",
-      liveUrl: "https://example.com/cms",
+      id: "crm-platform",
+      title: "CRM Platform",
+      description: "Business management application providing customer management, sales operations, reporting, workflow monitoring, and performance analytics for organizational growth.",
+      category: "Enterprise Platforms",
+      image: "assets/projects/crmplatform.png",
+      tech: ["Angular", "TypeScript", "PrimeNG", "MySQL", "Node.js", "Chart.js"],
+      features: ["Customer and lead management", "Sales tracking and performance monitoring", "Interactive dashboards", "Role-based user management", "Business reporting and analytics", "Workflow automation"],
+      githubUrl: "",
+      liveUrl: "",
       featured: false,
-      metrics: "Halved server payload transmission overhead weights"
+      metrics: "Improved customer and sales management processes"
+    },
+    {
+      id: "learnbyte",
+      title: "LearnByte",
+      description: "Online learning platform providing educational content, course management, learner progress tracking, assessments, and knowledge-sharing capabilities.",
+      category: "EdTech & Assessment",
+      image: "assets/projects/learnbyte.png",
+      tech: ["Angular", "TypeScript", "Bootstrap", "Node.js", "MongoDB"],
+      features: ["Course and content management", "Student progress tracking", "Interactive learning experience", "Assessment and evaluation modules", "Responsive educational platform", "User and enrollment management"],
+      githubUrl: "https://learnbyte.web.app",
+      liveUrl: "https://learnbyte..web.app",
+      featured: false,
+      metrics: "Digital learning and educational management platform"
+    },
+    {
+      id: "exbook",
+      title: "ExBook",
+      description: "Book exchange and management platform designed to connect users, manage book inventories, facilitate exchanges, and improve resource accessibility.",
+      category: "Business & E-Commerce",
+      image: "assets/projects/exbook.png",
+      tech: ["Angular", "TypeScript", "Bootstrap", "Node.js", "MongoDB"],
+      features: ["Book listing and management", "Book exchange workflows", "User profile management", "Search and filtering capabilities", "Inventory tracking", "Responsive user experience"],
+      githubUrl: "",
+      liveUrl: "",
+      featured: false,
+      metrics: "Book sharing and exchange management solution"
+    },
+    {
+      id: "govjobshub",
+      title: "GovJobsHub",
+      description: "Government job portal providing job notifications, recruitment updates, eligibility details, application guidance, and examination information.",
+      category: "Business & E-Commerce",
+      image: "assets/projects/govjobshub.png",
+      tech: ["Angular", "TypeScript", "Bootstrap", "Node.js", "MongoDB"],
+      features: ["Government job listings", "Recruitment notification management", "Search and category filtering", "Application guidance resources", "Exam and result updates", "Mobile responsive design"],
+      githubUrl: "",
+      liveUrl: "",
+      featured: false,
+      metrics: "Centralized government job information platform"
+    },
+    {
+      id: "portfolio",
+      title: "Personal Portfolio",
+      description: "Modern developer portfolio showcasing professional experience, projects, skills, achievements, and technical expertise through an interactive user experience.",
+      category: "Portfolio & Personal Sites",
+      image: "assets/projects/personalportfolio.png",
+      tech: ["Angular", "TypeScript", "Tailwind CSS", "PrimeNG"],
+      features: ["Interactive project showcase", "Professional timeline visualization", "Skills and technology presentation", "Responsive modern UI design", "Dynamic portfolio sections", "Performance-optimized architecture"],
+      githubUrl: "",
+      liveUrl: "",
+      featured: true,
+      metrics: "Comprehensive professional portfolio platform"
+    },
+    {
+      id: "littlebuds",
+      title: "Little Buds Garden Play School",
+      description: "A fully responsive preschool website developed for Little Buds Garden Play School. The platform showcases admissions, academics, faculty, events, notices, gallery, contact information, and inquiry management with SEO optimization and server-side rendering.",
+      category: "School Website",
+      image: "assets/projects/littlebuds.png",
+      tech: [
+        "Angular",
+        "TypeScript",
+        "SCSS",
+        "Angular SSR",
+        "EmailJS",
+        "Hostinger"
+      ],
+      features: [
+        "SEO-optimized architecture",
+        "Server-side rendering (SSR)",
+        "Online admission inquiry system",
+        "Contact and communication forms",
+        "Events and notices management",
+        "Faculty and gallery sections",
+        "Mobile-first responsive design",
+        "Accessibility-focused implementation"
+      ],
+      githubUrl: "",
+      liveUrl: "https://lbgpssupaul.web.app",
+      featured: true,
+      metrics: "Production-ready school management and admissions website"
+    },
+    {
+      id: "stxaviers",
+      title: "St. Xavier's Public School",
+      description: "A comprehensive school website developed for St. Xavier's Public School, Supaul. The platform provides admissions information, academic programs, faculty profiles, events, blogs, fee structures, results, gallery management, and inquiry handling through a modern responsive interface.",
+      category: "School Website",
+      image: "assets/projects/stxaviers.png",
+      tech: [
+        "Angular",
+        "TypeScript",
+        "SCSS",
+        "Angular SSR",
+        "EmailJS",
+        "Express",
+        "Hostinger"
+      ],
+      features: [
+        "SEO-optimized server-side rendering",
+        "Online admission inquiry system",
+        "Academic and curriculum showcase",
+        "Faculty and leadership profiles",
+        "School events and blog management",
+        "Fee structure and result sections",
+        "Integrated Google Maps location",
+        "Mobile-first responsive design",
+        "EmailJS contact integration",
+        "Performance-focused prerendering"
+      ],
+      githubUrl: "",
+      liveUrl: "https://stxavierspublicschools.in",
+      featured: true,
+      metrics: "Production-ready educational institution website with admissions and information management"
+    },
+    {
+      id: "devsight",
+      title: "DevSight",
+      description: "A modern developer toolbox built with Angular 21, providing privacy-focused, offline-first utilities for developers. The platform includes JSON tools, Angular generators, TypeScript utilities, RxJS visualizers, security tools, regex testing, SEO generators, CSS playgrounds, and productivity-focused developer resources.",
+      category: "Developer Tools",
+      image: "assets/projects/devsight.png",
+      tech: [
+        "Angular 21",
+        "TypeScript",
+        "Angular Material",
+        "Angular SSR",
+        "Express",
+        "RxJS",
+        "Tailwind CSS",
+        "Google GenAI",
+        "Motion"
+      ],
+      features: [
+        "JSON formatter, validator, and minifier",
+        "Angular component and service generators",
+        "JWT decoder and security utilities",
+        "Password and UUID generators",
+        "Regex testing and debugging studio",
+        "RxJS stream visualization tools",
+        "TypeScript interface and model generators",
+        "SEO meta tag and schema generators",
+        "CSS and Tailwind visual playgrounds",
+        "Unix timestamp and date-time converters",
+        "100% client-side privacy-focused processing",
+        "Server-side rendering with Angular SSR",
+        "Mobile-first responsive design",
+        "Static content pages with SEO optimization"
+      ],
+      githubUrl: "",
+      liveUrl: "https://devsight.dev",
+      featured: true,
+      metrics: "Enterprise-grade Angular 21 developer toolbox featuring 10+ utility categories and privacy-first offline processing"
+    },
+    {
+      id: "examio",
+      title: "Examio",
+      description: "An intelligent assessment platform that helps developers, students, and job seekers evaluate their skills through interactive coding challenges, aptitude tests, and competitive exam simulations. Built with Angular and optimized for performance, analytics, and user engagement.",
+      category: "EdTech & Skill Assessment",
+      image: "assets/projects/examio.png",
+      tech: [
+        "Angular 18",
+        "TypeScript",
+        "RxJS",
+        "Tailwind CSS",
+        "SCSS",
+        "Highlight.js",
+        "JSON-LD SEO",
+        "Google Authentication"
+      ],
+      features: [
+        "Interactive coding assessments",
+        "Programming language-specific quizzes",
+        "Technical interview preparation",
+        "Aptitude and reasoning examinations",
+        "Competitive exam mock tests",
+        "Real-time countdown timers",
+        "Automatic submission and answer locking",
+        "Custom quiz generation workflows",
+        "Difficulty-based question filtering",
+        "Detailed scorecards and reports",
+        "Performance tracking dashboard",
+        "Solution explanations and review mode",
+        "SEO-ready architecture",
+        "Social sharing metadata support",
+        "Responsive cross-device experience"
+      ],
+      githubUrl: "",
+      liveUrl: "https://examio-app.com",
+      featured: true,
+      metrics: "Smart assessment platform delivering coding, aptitude, and competitive exam testing with advanced analytics and configurable exam simulations"
+    },
+    {
+      id: "epic",
+      title: "EPIC",
+      description: "An enterprise-grade pharmaceutical regulatory and quality management platform used to oversee medicine release testing, product compliance, stability analysis, and approval workflows across multiple countries. In this project, I worked as a key developer responsible for implementing critical frontend functionalities, building complex Angular 19 modules, and integrating GraphQL-based data services to support global regulatory operations. The system centralizes complex regulatory processes, laboratory testing data, and quality assurance operations into a unified analytics-driven ecosystem.",
+      category: "Healthcare & Life Sciences",
+      image: "assets/projects/epic.png",
+      tech: [
+        "Angular 19",
+        "GraphQL",
+        ".NET Core API",
+        "TypeScript",
+        "RxJS",
+        "ECharts",
+        "AG Grid",
+        "D3.js",
+        "EJS Templating",
+        "Interactive Maps",
+        "Workflow Diagrams",
+        "SQL Server"
+      ],
+      features: [
+        "End-to-end pharmaceutical release testing management",
+        "Multi-country regulatory compliance workflows",
+        "Country-specific rules, validation, and approval processes",
+        "Medicine stability and laboratory testing analysis",
+        "Batch release lifecycle tracking and monitoring",
+        "Advanced regulatory reporting dashboards",
+        "Interactive charts, graphs, and KPI visualizations",
+        "Enterprise-grade data grids with filtering and export",
+        "Geographical compliance visualization using maps",
+        "Process flow and workflow diagram visualization",
+        "Documented regulatory submission tracking",
+        "Audit-ready compliance history and traceability",
+        "Real-time operational insights and analytics",
+        "Dynamic UI rendering using EJS templates for reports",
+        "Scalable GraphQL-based data aggregation layer"
+      ],
+      githubUrl: "",
+      liveUrl: "",
+      featured: true,
+      metrics: "Enterprise pharmaceutical platform supporting global medicine release testing, regulatory compliance, batch quality analysis, and multi-country approval workflows with advanced analytics and visualization systems"
+    },
+    {
+      id: "healthorbit",
+      title: "HealthOrbit AI",
+      description: "A modern AI-driven healthcare platform designed to streamline health data insights, patient-centric workflows, and intelligent healthcare automation. In this project, I worked as an Angular developer, contributing to the development of key frontend modules, reusable UI components, and performance-optimized application features to enhance user experience and platform responsiveness.",
+      category: "AI Healthcare Platform",
+      image: "assets/projects/healthorbit.png",
+      tech: [
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "SCSS",
+        "REST APIs",
+        "HTML5",
+        "CSS3",
+        "AI Integration"
+      ],
+      features: [
+        "AI-powered healthcare insights dashboard",
+        "Patient data visualization and management",
+        "Interactive and responsive UI components",
+        "Role-based access and user workflows",
+        "Real-time data updates and API integration",
+        "Modular and reusable Angular architecture",
+        "Performance-optimized frontend rendering",
+        "Healthcare analytics and reporting views",
+        "Secure and scalable application structure"
+      ],
+      githubUrl: "",
+      liveUrl: "https://healthorbit.ai/",
+      featured: true,
+      metrics: "AI-powered healthcare platform enabling intelligent data insights, workflow automation, and modern patient-centric digital experiences"
     }
   ],
   aiShowcase: {
@@ -449,64 +912,166 @@ export const PORTFOLIO_DATA: PortfolioData = {
   ],
   experience: [
     {
-      id: "exp-1",
-      role: "Lead Full Stack Engineer",
-      company: "CognitiveFlow Solutions",
-      location: "Bengaluru, India (Hybrid)",
-      period: "2024 - Present",
+      id: "edu-1",
+      role: "10th (Matriculation)",
+      company: "Bihar School Examination Board (BSEB)",
+      location: "Bihar, India",
+      period: "2015 - 2016",
       achievements: [
-        "Architected enterprise-grade Angular web applications backed by Express.js microservices",
-        "Designed semantic search indexes and integrated streaming model tools, decreasing query delays by 40%",
-        "Mentored a development team, standardizing Git branching protocols and automated review pipelines"
-      ],
-      type: "work",
-      skillsUsed: ["Angular 21", "Signals", "TypeScript", "Express.js", "Gemini API", "RxJS"],
-      metricsText: "40% latency reduction & 99.9% uptime"
-    },
-    {
-      id: "exp-2",
-      role: "Software Developer",
-      company: "SaaSForge Technologies",
-      location: "Bengaluru, India",
-      period: "2022 - 2024",
-      achievements: [
-        "Migrated complex enterprise workspaces into Angular standalone structures, drastically reducing page loads",
-        "Constructed custom GraphQL query pipelines, halving backend transfer payloads",
-        "Leveraged AWS infrastructures to deploy high-availability Docker services, ensuring 99.98% runtime"
-      ],
-      type: "work",
-      skillsUsed: ["Angular Standalone", "GraphQL", "AWS EC2/S3", "MongoDB", "Node.js"],
-      metricsText: "91% browser memory footprint reduction"
-    },
-    {
-      id: "exp-3",
-      role: "Lead Developer & Open Source Creator",
-      company: "GitHub Community & Labs",
-      location: "Remote",
-      period: "2021 - 2022",
-      achievements: [
-        "Published 'angular-signals-dashboard' boilerplate receiving 120+ GitHub stars",
-        "Contributed optimization patches to open source GraphQL and D3 rendering packages",
-        "Designed local vector embedding router for lightweight semantic model filtering"
-      ],
-      type: "milestone",
-      skillsUsed: ["D3.js", "GitHub Actions", "Open Source", "TypeScript"],
-      metricsText: "Built tools starred by 400+ developers"
-    },
-    {
-      id: "exp-4",
-      role: "B.E. Computer Science & Engineering",
-      company: "Visvesvaraya Technological University",
-      location: "Bengaluru, India",
-      period: "2018 - 2022",
-      achievements: [
-        "Specialized in Advanced Data Structures, Web Engineering, and Artificial Intelligence",
-        "Graduated with Distinction, developing an automated curriculum scheduling agent as the final year capstone",
-        "Led the student technical committee organizing statewide hackathons and algorithmic workshops"
+        "Completed secondary education with a strong foundation in Mathematics, Science, Languages, and Social Studies.",
+        "Developed analytical and problem-solving skills through academic coursework.",
+        "Achieved an overall score of 75.40%."
       ],
       type: "education",
-      skillsUsed: ["Algorithms", "Data Structures", "Web Architectures", "Database Design"],
-      metricsText: "First Class with Distinction (Honors)"
+      skillsUsed: ["Mathematics", "Science", "Social Studies", "Languages"],
+      metricsText: "Percentage: 75.40%"
+    },
+    {
+      id: "edu-2",
+      role: "12th (Intermediate - Science)",
+      company: "Bihar School Examination Board (BSEB)",
+      location: "Bihar, India",
+      period: "2016 - 2018",
+      achievements: [
+        "Pursued Science stream with a focus on Mathematics, Physics, and Chemistry.",
+        "Strengthened logical reasoning and quantitative aptitude skills.",
+        "Successfully completed Intermediate education with 66.20% marks."
+      ],
+      type: "education",
+      skillsUsed: ["Mathematics", "Physics", "Chemistry", "Problem Solving"],
+      metricsText: "Percentage: 66.20%"
+    },
+    {
+      id: "edu-3",
+      role: "B.Tech (Computer Science & Engineering)",
+      company: "Gulzar Group of Institutes, IK Gujral PTU",
+      location: "Khanna, Punjab, India",
+      period: "2018 - 2022",
+      achievements: [
+        "Completed undergraduate studies in Computer Science and Engineering.",
+        "Specialized in programming, algorithms, software development, and database management.",
+        "Built a strong foundation for a professional career in software engineering.",
+        "Graduated with an overall academic score of 75.53% (Grade A)."
+      ],
+      type: "education",
+      skillsUsed: [
+        "Programming",
+        "Data Structures",
+        "Algorithms",
+        "Database Management",
+        "Software Engineering"
+      ],
+      metricsText: "Percentage: 75.53% (A)"
+    },
+    {
+      id: "job-1",
+      role: "Software Development Intern",
+      company: "Anviam Solutions Pvt. Ltd.",
+      location: "Mohali, Phase 8B, India",
+      period: "Feb 2022 - Aug 2022",
+      achievements: [
+        "Worked as an intern for 6 months, gaining hands-on experience with HTML, CSS, and JavaScript.",
+        "Developed proficiency in Angular, TypeScript, and Angular Material.",
+        "Built responsive user interfaces using Angular Material components.",
+        "Collaborated with team members to integrate frontend applications with backend APIs."
+      ],
+      type: "work",
+      skillsUsed: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Angular",
+        "TypeScript",
+        "Angular Material"
+      ],
+      metricsText: "6 Months Internship"
+    },
+    {
+      id: "job-2",
+      role: "Software Developer",
+      company: "Anviam Solutions Pvt. Ltd.",
+      location: "Mohali, Phase 8B, India",
+      period: "Aug 2022 - Aug 2024",
+      achievements: [
+        "Developed and maintained frontend applications using Angular, Angular CLI, and Angular Material.",
+        "Implemented responsive user interfaces with Bootstrap and Tailwind CSS.",
+        "Integrated interactive dashboards and reports using Chart.js, mChart, and Highcharts.",
+        "Collaborated with backend teams to integrate Angular applications with Node.js and Express.js APIs.",
+        "Designed and implemented scalable RESTful APIs using Node.js and Express.js.",
+        "Managed databases including MySQL and MongoDB.",
+        "Implemented authentication and authorization using JWT and OAuth.",
+        "Utilized Git, GitHub, GitLab, and Bitbucket for version control and collaboration."
+      ],
+      type: "work",
+      skillsUsed: [
+        "Angular",
+        "Angular Material",
+        "TypeScript",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "MongoDB",
+        "JWT",
+        "OAuth",
+        "Git"
+      ],
+      metricsText: "2+ Years Professional Experience"
+    },
+    {
+      id: "edu-4",
+      role: "MBA (Business Analytics)",
+      company: "Lovely Professional University",
+      location: "Punjab, India",
+      period: "2024 - 2026",
+      achievements: [
+        "Currently pursuing MBA with specialization in Business Analytics.",
+        "Developing expertise in business intelligence, analytics, and data-driven decision making.",
+        "Combining technical and managerial skills to solve complex business challenges."
+      ],
+      type: "education",
+      skillsUsed: [
+        "Business Analytics",
+        "Data Analysis",
+        "Business Intelligence",
+        "Strategic Management"
+      ],
+      metricsText: "Pursuing"
+    },
+    {
+      id: "job-3",
+      role: "Angular Developer",
+      company: "Jalson Business Solutions LLP",
+      location: "SAS Nagar, A-28(C), Phase 7, India",
+      period: "Sep 2024 - Present",
+      achievements: [
+        "Developing and maintaining enterprise-level web applications using Angular Standalone Components and TypeScript.",
+        "Integrated GraphQL APIs and .NET backend services to build scalable and high-performance applications.",
+        "Implemented advanced data visualization solutions using charts, graphs, dashboards, and diagram components.",
+        "Worked extensively with Syncfusion EJ2 components including Grid, Chart, Diagram, and Data Management controls.",
+        "Integrated AI-powered features and services into business applications to enhance automation and user experience.",
+        "Led the development and maintenance of core product functionalities, ensuring scalability, performance, and reliability.",
+        "Collaborated with cross-functional teams to design and deliver feature-rich enterprise solutions.",
+        "Designed and developed the company project 'Credible Planning' from the ground up, contributing to architecture, UI development, and feature implementation."
+      ],
+      type: "work",
+      skillsUsed: [
+        "Angular",
+        "TypeScript",
+        "Angular Standalone Components",
+        "GraphQL",
+        ".NET API Integration",
+        "Syncfusion EJ2",
+        "Charts & Data Visualization",
+        "Diagram Components",
+        "AI Integration",
+        "REST APIs",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      metricsText: "Enterprise Product Development"
     }
   ],
   blog: [
@@ -518,7 +1083,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       readTime: "6 min read",
       date: "May 18, 2026",
       tags: ["Angular", "Architecture", "TypeScript"],
-      coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80",
+      coverImage: "assets/article/article.png",
       seoTitle: "Structuring Scalable Enterprise Folders with Angular 21 | Web Architecture",
       seoDescription: "Examine advanced architecture concepts for corporate Angular applications: structure standalones, map nested routes, organize custom scopes, and design signals.",
       seoKeywords: ["Angular 21", "Enterprise Folders", "Zoneless Architecture", "Signals Development", "TypeScript Scalability"],
@@ -554,7 +1119,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       readTime: "8 min read",
       date: "April 29, 2026",
       tags: ["GraphQL", "Database", "Node.js"],
-      coverImage: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80",
+      coverImage: "assets/article/article.png",
       seoTitle: "Maximizing GraphQL Transmission Efficiencies | API Tuning & Schema Optimization",
       seoDescription: "Learn how to optimize GraphQL transfer payloads, secure deep resolver nested relationships, solve N+1 database querying issues, and configure schema lookahead metrics.",
       seoKeywords: ["GraphQL Optimization", "N+1 Problem Solve", "Schema Resolvers", "Node.js API Tuning", "Enterprise Microservices"],
@@ -590,7 +1155,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       readTime: "10 min read",
       date: "March 12, 2026",
       tags: ["AI Tools", "TypeScript", "Express.js"],
-      coverImage: "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=600&q=80",
+      coverImage: "assets/article/article.png",
       seoTitle: "High-Reliability Generative Model Integrations | AI Developer Playbook",
       seoDescription: "Discover how to structure backend Express pathways with strict JSON schema declarations using the Google GenAI SDK to secure predictable responses.",
       seoKeywords: ["Gemini API", "Google GenAI SDK", "Structured JSON Schema", "AI Integrations", "TypeScript Backend"],
@@ -626,7 +1191,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       position: "VP of Product",
       company: "ApexAnalytics",
       feedback: "Praveen did an outstanding job redesigning our telemetries interface. His Angular Signal configuration turned our laggy interface into an ultra-responsive workspace. Exceptional visual design combined with elite technical expertise.",
-      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
+      avatar: "assets/banner.jpg"
     },
     {
       id: "test-2",
@@ -634,7 +1199,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       position: "CTO",
       company: "Synthetica AI",
       feedback: "An AI integration master. Praveen structured a seamless Express API utilizing Google's schema-forcing models that resolved all our response format bugs. The 'Ask AI About Me' feature on this site is a perfect showcase of his skills.",
-      avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80"
+      avatar: "assets/banner.jpg"
     }
   ],
   githubStats: {
@@ -644,7 +1209,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       {
         name: "angular-signals-dashboard",
         description: "A premium boilerplate for dashboard layouts using zoneless architecture, tailwind transitions and signals pipeline.",
-        stars: 124,
+        stars: 1,
         forks: 32,
         language: "TypeScript",
         updatedAt: "2 days ago"
@@ -652,7 +1217,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       {
         name: "express-gemini-agent",
         description: "Sophisticated agent server using the @google/genai SDK, structured outputs and automatic function-calling integrations.",
-        stars: 289,
+        stars: 1,
         forks: 54,
         language: "TypeScript",
         updatedAt: "1 week ago"
@@ -660,7 +1225,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       {
         name: "d3-flow-chart",
         description: "Custom lightweight flow charts engine optimized for reactive UI widgets.",
-        stars: 76,
+        stars: 1,
         forks: 12,
         language: "JavaScript",
         updatedAt: "3 weeks ago"
