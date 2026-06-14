@@ -12,6 +12,7 @@ import { PORTFOLIO_DATA } from '../../data/data';
 })
 export class Blog {
   portfolioData = PORTFOLIO_DATA;
+  ui = PORTFOLIO_DATA.ui.blog;
   blogPosts = PORTFOLIO_DATA.blog;
   githubRepos = PORTFOLIO_DATA.githubStats.repos;
 }

@@ -83,28 +83,27 @@
             {{ uiStrings.shareText }}
           </h3>
           <p class="text-xs text-gray-400 leading-relaxed font-sans">
-            Help spread the word about this research. Feel free to copy and share the local address with other
-            engineering teams.
+            {{ uiStrings.shareDescription }}
           </p>
           <div class="pt-2 flex gap-2">
             <button
               class="flex-1 inline-flex items-center justify-between space-x-1.5 px-3 py-2 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 rounded-xl hover:bg-emerald-500/20 active:scale-95 transition-all cursor-pointer"
-              title="Copy Link">
+              [title]="uiStrings.copyLinkTitle">
               <mat-icon class="!text-xs h-3.5 w-3.5 leading-none" style="margin-bottom: -12px;margin-left: 6px;">link</mat-icon>
-              <span>URL Link</span>
+              <span>{{ uiStrings.urlLinkLabel }}</span>
             </button>
             <button
               class="flex-1 inline-flex items-center justify-between space-x-1.5 px-3 py-2 text-xs font-semibold text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 rounded-xl hover:bg-indigo-500/20 active:scale-95 transition-all cursor-pointer"
-              title="Share PDF">
+              [title]="uiStrings.sharePdfTitle">
               <mat-icon class="!text-xs h-3.5 w-3.5 leading-none" style="margin-bottom: -12px;margin-left: 6px;">share</mat-icon>
-              <span>Socials</span>
+              <span>{{ uiStrings.socialsLabel }}</span>
             </button>
           </div>
           <a [routerLink]="['/case-studies']"
             class="flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2 text-xs font-semibold text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 rounded-xl hover:bg-indigo-500/20 active:scale-95 transition-all cursor-pointer"
-            title="Read More">
+            [title]="uiStrings.readMoreTitle">
             <mat-icon class="!text-xs h-3.5 w-3.5 leading-none" style="margin-bottom: -12px;margin-left: 6px;">link</mat-icon>
-            <span>Case Studies</span>
+            <span>{{ uiStrings.caseStudiesLabel }}</span>
           </a>
         </div>
       </aside>

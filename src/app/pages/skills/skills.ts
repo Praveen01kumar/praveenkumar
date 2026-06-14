@@ -11,4 +11,5 @@ import { PORTFOLIO_DATA } from '../../data/data';
 })
 export class Skills {
   skillsCategories = PORTFOLIO_DATA.skills;
+  ui = PORTFOLIO_DATA.ui.skills;
 }

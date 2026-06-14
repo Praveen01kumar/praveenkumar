@@ -11,6 +11,7 @@ import { PORTFOLIO_DATA } from '../../data/data';
 })
 export class CaseStudies {
   allCaseStudies = PORTFOLIO_DATA.caseStudies;
+  ui = PORTFOLIO_DATA.ui.caseStudies;
   expandedCaseStudy = signal<string | null>(null);
 
   toggleCaseStudy(id: string) {

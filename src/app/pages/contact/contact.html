@@ -2,11 +2,10 @@
 <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10 relative">
   <div class="text-center max-w-3xl mx-auto space-y-4 mb-16 animate-fade-in">
     <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
-      Trusted by <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">Collaborators</span>
+      {{ ui.testimonialsTitle }} <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">{{ ui.testimonialsAccent }}</span>
     </h2>
     <p class="text-gray-400 text-sm">
-      Client feedback appreciating Praveen's agile deployment capabilities, clean structure standards, and responsive
-      system updates.
+      {{ ui.testimonialsDescription }}
     </p>
   </div>
 
@@ -39,12 +38,12 @@
       <div class="flex space-x-2">
         <button (click)="prevTestimonial()"
           class="w-10 h-10 p-2 rounded-xl border border-white/5 bg-white/5 text-gray-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
-          title="Previous Testimonial">
+          [title]="ui.previousTestimonialTitle">
           <mat-icon class="scale-90">arrow_back</mat-icon>
         </button>
         <button (click)="nextTestimonial()"
           class="w-10 h-10 p-2 rounded-xl border border-white/5 bg-white/5 text-gray-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none cursor-pointer"
-          title="Next Testimonial">
+          [title]="ui.nextTestimonialTitle">
           <mat-icon class="scale-90">arrow_forward</mat-icon>
         </button>
       </div>
@@ -59,11 +58,10 @@
 
     <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
       <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
-        Initiate <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">Connection</span>
+        {{ ui.title }} <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">{{ ui.accent }}</span>
       </h2>
       <p class="text-gray-400 text-sm">
-        Coordinate call schedules via Calendly, trigger direct emails, or consult the automatic AI Assistant
-        representing Praveen's resume.
+        {{ ui.description }}
       </p>
     </div>
 
@@ -72,7 +70,7 @@
       <!-- Interactive Information Cards Grid -->
       <div class="lg:col-span-5 space-y-8 flex flex-col justify-between">
         <div class="space-y-6">
-          <h3 class="font-display font-bold text-2xl text-white">Contact Parameters</h3>
+          <h3 class="font-display font-bold text-2xl text-white">{{ ui.contactParameters }}</h3>
 
           <div class="space-y-4">
             <!-- Location item -->
@@ -81,7 +79,7 @@
                 <mat-icon>place</mat-icon>
               </div>
               <div>
-                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">Location:</h4>
+                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">{{ ui.locationLabel }}</h4>
                 <p class="text-sm text-gray-100 font-medium">{{ dev.location }}</p>
               </div>
             </div>
@@ -92,10 +90,9 @@
                 <mat-icon>email</mat-icon>
               </div>
               <div>
-                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">E-Mail Address:
-                </h4>
-                <a href="mailto:praveenbgp6@gmail.com"
-                  class="text-sm text-gray-100 font-medium hover:text-emerald-400 transition-colors">praveenbgp6&#64;gmail.com</a>
+                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">{{ ui.emailLabel }}</h4>
+                <a [href]="emailSocial?.url"
+                  class="text-sm text-gray-100 font-medium hover:text-emerald-400 transition-colors">{{ emailDisplay }}</a>
               </div>
             </div>
 
@@ -105,11 +102,10 @@
                 <mat-icon>calendar_today</mat-icon>
               </div>
               <div>
-                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">Schedule Sync
-                  Meeting:</h4>
+                <h4 class="font-display font-semibold text-xs text-gray-400 uppercase tracking-wider">{{ ui.scheduleLabel }}</h4>
                 <a [href]="dev.calendlyPlaceholder" target="_blank"
                   class="text-sm text-emerald-400 hover:text-emerald-300 font-medium flex items-center space-x-1">
-                  <span>calendly.com/praveen-kumar</span>
+                  <span>{{ ui.calendlyDisplay }}</span>
                   <mat-icon class="!text-xs h-3 w-3 leading-none">launch</mat-icon>
                 </a>
               </div>
@@ -121,21 +117,20 @@
         <div class="p-4 rounded-xl glass-card flex flex-col justify-between h-44 relative overflow-hidden">
           <div class="absolute inset-0 cyber-grid opacity-30"></div>
           <div class="relative z-10 flex justify-between items-start text-[10px] font-mono text-gray-500">
-            <span>grid_index: IND.BLR</span>
-            <span>12.9716° N, 77.5946° E</span>
+            <span>{{ ui.gridIndex }}</span>
+            <span>{{ ui.coordinates }}</span>
           </div>
 
           <div class="relative z-10 text-center space-y-2 py-4">
             <span class="inline-flex h-3 w-3 rounded-full bg-emerald-500 animate-ping absolute -top-1 left-12"></span>
             <span
-              class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-mono text-[10px]">Active
-              Hub Location</span>
-            <p class="text-[11px] text-gray-400 font-sans">Praveen operates hybrid/remote from Mohali, Punjab, India.</p>
+              class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-mono text-[10px]">{{ ui.activeHubLabel }}</span>
+            <p class="text-[11px] text-gray-400 font-sans">{{ ui.activeHubDescription }}</p>
           </div>
 
           <div class="relative z-10 flex justify-between text-[8px] font-mono text-gray-600">
-            <span>status: CONNECTIVITY_STABLE</span>
-            <span>UTC: +5:30</span>
+            <span>{{ ui.statusText }}</span>
+            <span>{{ ui.utcText }}</span>
           </div>
         </div>
       </div>
@@ -143,7 +138,7 @@
       <!-- Contact Entry Form Column -->
       <div class="lg:col-span-7">
         <div class="rounded-3xl glass-card p-6 sm:p-8 space-y-6">
-          <h3 class="font-display font-bold text-2xl text-white">Coordinate Inquiries</h3>
+          <h3 class="font-display font-bold text-2xl text-white">{{ ui.formTitle }}</h3>
 
           @if (contactFormSubmitted()) {
           <!-- Success State -->
@@ -153,13 +148,12 @@
               <mat-icon class="scale-150">check</mat-icon>
             </div>
             <div class="space-y-1">
-              <h4 class="font-display font-medium text-lg text-white">Transmission Recorded!</h4>
-              <p class="text-xs text-gray-400 max-w-sm mx-auto font-sans">Thank you for connecting with Praveen. His AI
-                Assistant has cataloged your inquiry, and he will reply shortly!</p>
+              <h4 class="font-display font-medium text-lg text-white">{{ ui.successTitle }}</h4>
+              <p class="text-xs text-gray-400 max-w-sm mx-auto font-sans">{{ ui.successDescription }}</p>
             </div>
             <button (click)="resetContactState()"
               class="px-5 py-2 text-xs font-semibold text-white bg-white/5 hover:bg-white/10 border border-white/15 rounded-xl transition-all cursor-pointer">
-              Send Another Message
+              {{ ui.sendAnother }}
             </button>
           </div>
           } @else {
@@ -168,25 +162,21 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <!-- Name field -->
               <div class="space-y-1.5 font-mono">
-                <label for="form_name" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Full
-                  Name:</label>
-                <input type="text" id="form_name" formControlName="name" placeholder="e.g. John Doe"
+                <label for="form_name" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">{{ ui.nameLabel }}</label>
+                <input type="text" id="form_name" formControlName="name" [placeholder]="ui.namePlaceholder"
                   class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" />
                 @if (contactForm.get('name')?.touched && contactForm.get('name')?.invalid) {
-                <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid name (min 2
-                  chars)</span>
+                <span class="text-[10px] text-red-400 block font-medium font-sans">{{ ui.nameError }}</span>
                 }
               </div>
 
               <!-- Email field -->
               <div class="space-y-1.5 font-mono">
-                <label for="form_email" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Email
-                  Address:</label>
-                <input type="email" id="form_email" formControlName="email" placeholder="e.g. jdoe@apex.com"
+                <label for="form_email" class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">{{ ui.emailLabel }}</label>
+                <input type="email" id="form_email" formControlName="email" [placeholder]="ui.emailPlaceholder"
                   class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" />
                 @if (contactForm.get('email')?.touched && contactForm.get('email')?.invalid) {
-                <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid email
-                  address</span>
+                <span class="text-[10px] text-red-400 block font-medium font-sans">{{ ui.emailError }}</span>
                 }
               </div>
             </div>
@@ -194,27 +184,24 @@
             <!-- Subject field -->
             <div class="space-y-1.5 font-mono">
               <label for="form_subject"
-                class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Subject / Topic:</label>
+                class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">{{ ui.subjectLabel }}</label>
               <input type="text" id="form_subject" formControlName="subject"
-                placeholder="e.g. Project Consultation Inquiry"
+                [placeholder]="ui.subjectPlaceholder"
                 class="w-full px-4 py-2.5 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200" />
               @if (contactForm.get('subject')?.touched && contactForm.get('subject')?.invalid) {
-              <span class="text-[10px] text-red-400 block font-medium font-sans">Please enter a valid subject topic (min
-                5 chars)</span>
+              <span class="text-[10px] text-red-400 block font-medium font-sans">{{ ui.subjectError }}</span>
               }
             </div>
 
             <!-- Message flow field -->
             <div class="space-y-1.5 font-mono">
               <label for="form_message"
-                class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">Inquiry details / message
-                payload:</label>
+                class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block">{{ ui.messageLabel }}</label>
               <textarea id="form_message" formControlName="message" rows="5"
-                placeholder="Describe your project, roadmap, constraints, or schedule availability..."
+                [placeholder]="ui.messagePlaceholder"
                 class="w-full px-4 py-3 rounded-xl glass-input border border-white/10 hover:border-white/15 focus:border-emerald-500/50 focus:outline-none focus:ring-1 focus:ring-emerald-500/10 text-xs text-gray-200 leading-relaxed font-sans"></textarea>
               @if (contactForm.get('message')?.touched && contactForm.get('message')?.invalid) {
-              <span class="text-[10px] text-red-400 block font-medium font-sans">Please compile detailed instructions
-                (min 15 chars)</span>
+              <span class="text-[10px] text-red-400 block font-medium font-sans">{{ ui.messageError }}</span>
               }
             </div>
 
@@ -223,9 +210,9 @@
               class="w-full flex items-center justify-center space-x-2 px-6 py-3 font-semibold text-white bg-emerald-500 rounded-xl hover:bg-emerald-600 disabled:opacity-50 transition-all focus:outline-none shadow-lg shadow-emerald-500/10 cursor-pointer">
               @if (contactFormSending()) {
               <mat-icon class="animate-spin text-sm mr-1">hourglass_empty</mat-icon>
-              <span>Establishing Socket...</span>
+              <span>{{ ui.sendingLabel }}</span>
               } @else {
-              <span>Transmit Message</span>
+              <span>{{ ui.submitLabel }}</span>
               <mat-icon>send</mat-icon>
               }
             </button>

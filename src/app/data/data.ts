@@ -121,6 +121,13 @@ export interface PresetQuestion {
   category: string;
 }
 
+export interface ServiceItem {
+  id: number;
+  icon: string;
+  title: string;
+  description: string;
+}
+
 export interface PortfolioData {
   developer: {
     name: string;
@@ -157,6 +164,177 @@ export interface PortfolioData {
     repos: GithubRepo[];
   };
   presetQuestions: PresetQuestion[];
+  services: ServiceItem[];
+  ui: {
+    layout: {
+      themeToggleTitle: string;
+      closeNavigationTitle: string;
+      openNavigationTitle: string;
+      moreActions: string;
+      visualTheme: string;
+      lightMode: string;
+      darkMode: string;
+      toTopTitle: string;
+      toTopLabel: string;
+      copyrightSuffix: string;
+      angularCredit: string;
+      chatTitle: string;
+      chatPoweredBy: string;
+      minimizeChatTitle: string;
+      visitorLabel: string;
+      assistantLabel: string;
+      assistantThinking: string;
+      chatPlaceholder: string;
+      openChatTitle: string;
+      initialChatMessage: string;
+      chatFallbackMessage: string;
+    };
+    home: {
+      availability: string;
+      greetingPrefix: string;
+      primaryCta: string;
+      secondaryCta: string;
+      resumeCta: string;
+      connectLabel: string;
+      profileConfigLabel: string;
+      yearsShortLabel: string;
+      codeConst: string;
+      codeName: string;
+      codeExp: string;
+      codeRole: string;
+      codeRoleValue: string;
+      profileImageAlt: string;
+      servicesBadge: string;
+      servicesTitle: string;
+      servicesAccent: string;
+      servicesDescription: string;
+      typingTitles: string[];
+    };
+    skills: {
+      title: string;
+      accent: string;
+      suffix: string;
+      description: string;
+    };
+    projects: {
+      title: string;
+      accent: string;
+      description: string;
+      allFilter: string;
+      viewDetails: string;
+      githubTitle: string;
+      liveTitle: string;
+      closeDialogTitle: string;
+      metricPrefix: string;
+      featuresHeading: string;
+      techHeading: string;
+      repositoryLabel: string;
+      liveSiteLabel: string;
+    };
+    aiHub: {
+      titlePrefix: string;
+      accent: string;
+      titleSuffix: string;
+      description: string;
+      specsHeading: string;
+    };
+    caseStudies: {
+      title: string;
+      accent: string;
+      description: string;
+      challengeHeading: string;
+      solutionHeading: string;
+      architectureHeading: string;
+      stepPrefix: string;
+      obstaclesHeading: string;
+      gainsHeading: string;
+      outcomeLabel: string;
+    };
+    timeline: {
+      title: string;
+      accent: string;
+      description: string;
+      filters: { id: string; label: string; icon: string }[];
+      emptyTitle: string;
+      emptyDescription: string;
+    };
+    blog: {
+      title: string;
+      accent: string;
+      suffix: string;
+      description: string;
+      readArticle: string;
+      githubTitle: string;
+      githubAccent: string;
+      githubDescription: string;
+      contributionsLabel: string;
+      commitsThisYear: string;
+      commitActivityTitle: string;
+      lessLabel: string;
+      moreLabel: string;
+      codeActivityMetrics: string;
+      chartLabels: string[];
+      starsLabel: string;
+      forksLabel: string;
+    };
+    blogDetail: {
+      backToList: string;
+      shareText: string;
+      shareDescription: string;
+      copyLinkTitle: string;
+      urlLinkLabel: string;
+      sharePdfTitle: string;
+      socialsLabel: string;
+      readMoreTitle: string;
+      caseStudiesLabel: string;
+      relatedHeading: string;
+      relatedAccent: string;
+      relatedDescription: string;
+      readMoreBtn: string;
+      notFoundHeading: string;
+      notFoundDescription: string;
+      notFoundAction: string;
+      fallbackSeoTitle: string;
+    };
+    contact: {
+      testimonialsTitle: string;
+      testimonialsAccent: string;
+      testimonialsDescription: string;
+      previousTestimonialTitle: string;
+      nextTestimonialTitle: string;
+      title: string;
+      accent: string;
+      description: string;
+      contactParameters: string;
+      locationLabel: string;
+      emailLabel: string;
+      scheduleLabel: string;
+      calendlyDisplay: string;
+      gridIndex: string;
+      coordinates: string;
+      activeHubLabel: string;
+      activeHubDescription: string;
+      statusText: string;
+      utcText: string;
+      formTitle: string;
+      successTitle: string;
+      successDescription: string;
+      sendAnother: string;
+      nameLabel: string;
+      namePlaceholder: string;
+      nameError: string;
+      emailPlaceholder: string;
+      emailError: string;
+      subjectLabel: string;
+      subjectPlaceholder: string;
+      subjectError: string;
+      messageLabel: string;
+      messagePlaceholder: string;
+      messageError: string;
+      sendingLabel: string;
+      submitLabel: string;
+    };
+  };
   seoAndMeta: {
     title: string;
     description: string;
@@ -1239,6 +1417,254 @@ export const PORTFOLIO_DATA: PortfolioData = {
     { id: "q4", question: "Can he build custom SaaS apps or enterprise consoles?", category: "SaaS" },
     { id: "q5", question: "What sets him apart as an AI Integration Specialist?", category: "AI Specialist" }
   ],
+  services: [
+    {
+      id: 1,
+      icon: "web",
+      title: "Angular Development",
+      description: "Crafting dynamic, scalable and responsive Angular applications with clean architecture and exceptional user experience."
+    },
+    {
+      id: 2,
+      icon: "brush",
+      title: "UI/UX Designing",
+      description: "Designing modern and intuitive interfaces using Angular Material, PrimeNG, Bootstrap and Tailwind CSS."
+    },
+    {
+      id: 3,
+      icon: "palette",
+      title: "Custom Styling",
+      description: "Building unique visual identities through advanced CSS, SCSS, animations and custom design systems."
+    },
+    {
+      id: 4,
+      icon: "bar_chart",
+      title: "Data Visualization",
+      description: "Creating insightful dashboards using Chart.js, Highcharts and other visualization libraries."
+    },
+    {
+      id: 5,
+      icon: "dns",
+      title: "Node.js & Express",
+      description: "Developing secure and high-performance backend services with Node.js and Express.js."
+    },
+    {
+      id: 6,
+      icon: "storage",
+      title: "Database Management",
+      description: "Designing and managing MySQL, MongoDB, Sequelize and TypeORM based data solutions."
+    },
+    {
+      id: 7,
+      icon: "api",
+      title: "API Development",
+      description: "Building scalable REST APIs and backend integrations for seamless communication between systems."
+    },
+    {
+      id: 8,
+      icon: "devices",
+      title: "Web Applications",
+      description: "Developing tailor-made business applications with Angular, Node.js and cloud-ready architecture."
+    },
+    {
+      id: 9,
+      icon: "person",
+      title: "Portfolio Websites",
+      description: "Creating modern portfolio websites that highlight personal brands, projects and achievements."
+    },
+    {
+      id: 10,
+      icon: "shopping_cart",
+      title: "E-Commerce Solutions",
+      description: "Building scalable online stores with secure payments, product management and optimized performance."
+    },
+    {
+      id: 11,
+      icon: "school",
+      title: "E-Learning Solutions",
+      description: "Developing interactive learning platforms with course management and student engagement features."
+    },
+    {
+      id: 12,
+      icon: "hub",
+      title: "Real-Time Applications",
+      description: "Implementing WebSockets and Socket.IO powered systems for live updates and collaboration."
+    }
+  ],
+  ui: {
+    layout: {
+      themeToggleTitle: "Toggle Visual Theme",
+      closeNavigationTitle: "Close Navigation Menu",
+      openNavigationTitle: "Open Navigation Menu",
+      moreActions: "More Actions",
+      visualTheme: "Visual Theme",
+      lightMode: "Light Mode",
+      darkMode: "Dark Mode",
+      toTopTitle: "Scroll back up to standard welcome message",
+      toTopLabel: "To Top",
+      copyrightSuffix: "All operations recorded.",
+      angularCredit: "Designed with Zoneless Angular 21 Standalone.",
+      chatTitle: "Praveen's Digital Twin",
+      chatPoweredBy: "Powered by Gemini 3.5 Flash",
+      minimizeChatTitle: "Minimize chat panel",
+      visitorLabel: "Visitor",
+      assistantLabel: "Assistant AI",
+      assistantThinking: "Assistant AI is thinking...",
+      chatPlaceholder: "Ask AI about developer skills, cases...",
+      openChatTitle: "Open AI Digital Agent assistant widget",
+      initialChatMessage: "Hello! I am Praveen's AI Assistant. Ask me anything about his technical stack, key projects, cloud experience, or availability!",
+      chatFallbackMessage: "I are experiencing slight difficulties establishing connection with my cognitive core. Please try again, or connect directly through email above!"
+    },
+    home: {
+      availability: "Available for Hire",
+      greetingPrefix: "Hi, I am",
+      primaryCta: "View Projects",
+      secondaryCta: "Hire Me",
+      resumeCta: "Resume",
+      connectLabel: "Connect:",
+      profileConfigLabel: "profile.config",
+      yearsShortLabel: "yrs",
+      codeConst: "const",
+      codeName: "name",
+      codeExp: "exp",
+      codeRole: "role",
+      codeRoleValue: "Angular Developer",
+      profileImageAlt: "Praveen Kumar Profile",
+      servicesBadge: "Features",
+      servicesTitle: "What I",
+      servicesAccent: "Do?",
+      servicesDescription: "Delivering scalable web solutions, intuitive interfaces, and modern full-stack architectures powered by Angular, Node.js, AI, and cloud technologies.",
+      typingTitles: ["Angular Developer", "Node.js Engineer", "AI App Builder", "Full Stack Engineer"]
+    },
+    skills: {
+      title: "Technical",
+      accent: "Capabilities",
+      suffix: "& Frameworks",
+      description: "Praveen's modular, secure full stack engineering toolkit refined across production cloud scales and automated intelligence setups."
+    },
+    projects: {
+      title: "Featured",
+      accent: "Case Projects",
+      description: "A selection of modern web creations and analytics workspaces designed with strict load limits, accessible structures, and fully responsive grid flows.",
+      allFilter: "All",
+      viewDetails: "View Details",
+      githubTitle: "View on GitHub",
+      liveTitle: "Visit Live Demopage",
+      closeDialogTitle: "Close dialog panel",
+      metricPrefix: "Speed and performance stats:",
+      featuresHeading: "Key Engineering Components:",
+      techHeading: "Engineered With:",
+      repositoryLabel: "Repository",
+      liveSiteLabel: "Live Site URL"
+    },
+    aiHub: {
+      titlePrefix: "AI &",
+      accent: "Cognitive Integrations",
+      titleSuffix: "Hub",
+      description: "A showcase of clean model schema design architectures and secure multi-turn tool calling middleware setups engineered for maximum reliability.",
+      specsHeading: "Security & Performance Specs:"
+    },
+    caseStudies: {
+      title: "System",
+      accent: "Architecture Cases",
+      description: "Deep-dives displaying challenge landscapes, custom RAG integrations, and core standalone optimizations.",
+      challengeHeading: "Challenge Narrative:",
+      solutionHeading: "Solution Config:",
+      architectureHeading: "Visual Flow Architecture:",
+      stepPrefix: "T",
+      obstaclesHeading: "Unresolved Obstacles Checked:",
+      gainsHeading: "Core Performance Gains Checked:",
+      outcomeLabel: "Outcome:"
+    },
+    timeline: {
+      title: "Professional",
+      accent: "Timeline",
+      description: "Praveen's commercial accomplishments optimizing workflows and spearheading full stack modules across rapid milestones.",
+      filters: [
+        { id: "all", label: "All Milestones", icon: "all_inclusive" },
+        { id: "work", label: "Work Experience", icon: "business_center" },
+        { id: "education", label: "Education & Honors", icon: "school" }
+      ],
+      emptyTitle: "No milestone records match this filter parameter.",
+      emptyDescription: "Try choosing another filter category tab to view other tracks of Praveen's curriculum."
+    },
+    blog: {
+      title: "Technical",
+      accent: "Insights",
+      suffix: "& Stacks",
+      description: "Blogs written by Praveen reviewing design schemas, scaling structures, and autonomous integrations.",
+      readArticle: "Read Full Article",
+      githubTitle: "GitHub Commits",
+      githubAccent: "Activity Analytics",
+      githubDescription: "A rendering of actual codebase changes and public open-source boilers updated to active profiles.",
+      contributionsLabel: "contributions",
+      commitsThisYear: "commits this year",
+      commitActivityTitle: "Commits activity log.",
+      lessLabel: "Less",
+      moreLabel: "More",
+      codeActivityMetrics: "Code Activity Metrics (Angular vs Node):",
+      chartLabels: ["Angular", "Node", "GraphQL", "SQL/Mongo"],
+      starsLabel: "stars",
+      forksLabel: "forks"
+    },
+    blogDetail: {
+      backToList: "Back to blogs",
+      shareText: "Share Article",
+      shareDescription: "Help spread the word about this research. Feel free to copy and share the local address with other engineering teams.",
+      copyLinkTitle: "Copy Link",
+      urlLinkLabel: "URL Link",
+      sharePdfTitle: "Share PDF",
+      socialsLabel: "Socials",
+      readMoreTitle: "Read More",
+      caseStudiesLabel: "Case Studies",
+      relatedHeading: "Related",
+      relatedAccent: "Insights",
+      relatedDescription: "Read other architectural and database engineering notes written by Praveen.",
+      readMoreBtn: "Read Full Post",
+      notFoundHeading: "Article Not Found",
+      notFoundDescription: "The requested technical insight could not be retrieved from the server database.",
+      notFoundAction: "Explore Portfolio Blogs",
+      fallbackSeoTitle: "Technical Insight Not Found | Praveen BGP"
+    },
+    contact: {
+      testimonialsTitle: "Trusted by",
+      testimonialsAccent: "Collaborators",
+      testimonialsDescription: "Client feedback appreciating Praveen's agile deployment capabilities, clean structure standards, and responsive system updates.",
+      previousTestimonialTitle: "Previous Testimonial",
+      nextTestimonialTitle: "Next Testimonial",
+      title: "Initiate",
+      accent: "Connection",
+      description: "Coordinate call schedules via Calendly, trigger direct emails, or consult the automatic AI Assistant representing Praveen's resume.",
+      contactParameters: "Contact Parameters",
+      locationLabel: "Location:",
+      emailLabel: "E-Mail Address:",
+      scheduleLabel: "Schedule Sync Meeting:",
+      calendlyDisplay: "calendly.com/praveen-kumar",
+      gridIndex: "grid_index: IND.BLR",
+      coordinates: "12.9716° N, 77.5946° E",
+      activeHubLabel: "Active Hub Location",
+      activeHubDescription: "Praveen operates hybrid/remote from Mohali, Punjab, India.",
+      statusText: "status: CONNECTIVITY_STABLE",
+      utcText: "UTC: +5:30",
+      formTitle: "Coordinate Inquiries",
+      successTitle: "Transmission Recorded!",
+      successDescription: "Thank you for connecting with Praveen. His AI Assistant has cataloged your inquiry, and he will reply shortly!",
+      sendAnother: "Send Another Message",
+      nameLabel: "Full Name:",
+      namePlaceholder: "e.g. John Doe",
+      nameError: "Please enter a valid name (min 2 chars)",
+      emailPlaceholder: "e.g. jdoe@apex.com",
+      emailError: "Please enter a valid email address",
+      subjectLabel: "Subject / Topic:",
+      subjectPlaceholder: "e.g. Project Consultation Inquiry",
+      subjectError: "Please enter a valid subject topic (min 5 chars)",
+      messageLabel: "Inquiry details / message payload:",
+      messagePlaceholder: "Describe your project, roadmap, constraints, or schedule availability...",
+      messageError: "Please compile detailed instructions (min 15 chars)",
+      sendingLabel: "Establishing Socket...",
+      submitLabel: "Transmit Message"
+    }
+  },
   seoAndMeta: {
     title: "Praveen Kumar | Portfolio - Full Stack Software Developer & AI Specialist",
     description: "Personal portfolio website of Praveen Kumar, featuring modern responsive Angular sections, skills counters, AI projects showcase, test reviews, and native chat tools.",

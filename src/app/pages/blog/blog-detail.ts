@@ -16,18 +16,7 @@ export class BlogDetail {
   private titleService = inject(Title);
   private metaService = inject(Meta);
 
-  // Dynamic content configuration to avoid static string hardcoding in templates
-  uiStrings = {
-    backToList: 'Back to blogs',
-    shareText: 'Share Article',
-    relatedHeading: 'Related',
-    relatedAccent: 'Insights',
-    relatedDescription: 'Read other architectural and database engineering notes written by Praveen.',
-    readMoreBtn: 'Read Full Post',
-    notFoundHeading: 'Article Not Found',
-    notFoundDescription: 'The requested technical insight could not be retrieved from the server database.',
-    notFoundAction: 'Explore Portfolio Blogs'
-  };
+  uiStrings = PORTFOLIO_DATA.ui.blogDetail;
 
   // Modern state tracking with Angular signals
   articleId = signal<string | null>(null);
@@ -62,7 +51,7 @@ export class BlogDetail {
         this.metaService.updateTag({ property: 'og:type', content: 'article' });
         this.metaService.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
       } else {
-        this.titleService.setTitle('Technical Insight Not Found | Praveen BGP');
+        this.titleService.setTitle(this.uiStrings.fallbackSeoTitle);
       }
     });
   }

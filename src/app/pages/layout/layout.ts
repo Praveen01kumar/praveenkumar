@@ -24,6 +24,7 @@ export class Layout implements OnInit {
   portfolioData = PORTFOLIO_DATA;
   dev = PORTFOLIO_DATA.developer;
   navigation = PORTFOLIO_DATA.navigation;
+  ui = PORTFOLIO_DATA.ui.layout;
 
   // Global visual theme control state
   darkMode = signal<boolean>(true);
@@ -36,7 +37,7 @@ export class Layout implements OnInit {
   chatMessages = signal<ChatMessage[]>([
     {
       role: 'assistant',
-      text: "Hello! I am Praveen's AI Assistant. Ask me anything about his technical stack, key projects, cloud experience, or availability!",
+      text: this.ui.initialChatMessage,
       time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
     }
   ]);
@@ -163,7 +164,7 @@ export class Layout implements OnInit {
         ...msgs,
         {
           role: 'assistant',
-          text: "I are experiencing slight difficulties establishing connection with my cognitive core. Please try again, or connect directly through email above!",
+          text: this.ui.chatFallbackMessage,
           time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
         }
       ]);

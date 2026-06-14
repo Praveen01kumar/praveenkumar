@@ -4,10 +4,10 @@
     
     <div class="text-center max-w-3xl mx-auto space-y-4 mb-16 animate-fade-in">
       <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
-        AI & <span class="text-gradient bg-gradient-to-r from-emerald-400 via-teal-400 to-indigo-400 animate-pulse">Cognitive Integrations</span> Hub
+        {{ ui.titlePrefix }} <span class="text-gradient bg-gradient-to-r from-emerald-400 via-teal-400 to-indigo-400 animate-pulse">{{ ui.accent }}</span> {{ ui.titleSuffix }}
       </h2>
       <p class="text-gray-400 text-sm">
-        A showcase of clean model schema design architectures and secure multi-turn tool calling middleware setups engineered for maximum reliability.
+        {{ ui.description }}
       </p>
     </div>
 
@@ -39,7 +39,7 @@
 
             <!-- Specs checks -->
             <div class="pt-4 border-t border-white/5 space-y-2.5">
-              <span class="block font-mono text-[9px] uppercase tracking-wider text-gray-500">Security & Performance Specs:</span>
+              <span class="block font-mono text-[9px] uppercase tracking-wider text-gray-500">{{ ui.specsHeading }}</span>
               @for (bullet of item.details; track bullet) {
                 <div class="flex items-start text-[11px] text-gray-400">
                   <mat-icon class="text-emerald-500 !text-sm leading-none h-4 w-4 mr-1.5 flex-shrink-0">check_circle_outline</mat-icon>

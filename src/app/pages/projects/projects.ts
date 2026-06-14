@@ -11,15 +11,16 @@ import { PORTFOLIO_DATA, ProjectItem } from '../../data/data';
 })
 export class Projects {
   allProjects = PORTFOLIO_DATA.projects;
+  ui = PORTFOLIO_DATA.ui.projects;
   
   // Signals for state management
-  projectFilter = signal<string>('All');
+  projectFilter = signal<string>(this.ui.allFilter);
   selectedProject = signal<ProjectItem | null>(null);
 
   // Computed signal for filtered projects
   filteredProjects = computed(() => {
     const filter = this.projectFilter();
-    if (filter === 'All') {
+    if (filter === this.ui.allFilter) {
       return this.allProjects;
     }
     return this.allProjects.filter(p => p.category === filter);
@@ -28,7 +29,7 @@ export class Projects {
   // Unique project categories (for template tag lists)
   projectCategories = computed(() => {
     const cats = new Set<string>();
-    cats.add('All');
+    cats.add(this.ui.allFilter);
     this.allProjects.forEach(p => cats.add(p.category));
     return Array.from(cats);
   });

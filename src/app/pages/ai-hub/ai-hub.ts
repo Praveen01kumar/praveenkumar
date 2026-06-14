@@ -11,4 +11,5 @@ import { PORTFOLIO_DATA } from '../../data/data';
 })
 export class AiHub {
   aiShowcase = PORTFOLIO_DATA.aiShowcase;
+  ui = PORTFOLIO_DATA.ui.aiHub;
 }

@@ -3,10 +3,10 @@
   <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 animate-fade-in">
     <div class="space-y-4 max-w-2xl">
       <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
-        Featured <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">Case Projects</span>
+        {{ ui.title }} <span class="text-gradient bg-gradient-to-r from-emerald-400 to-indigo-400">{{ ui.accent }}</span>
       </h2>
       <p class="text-gray-400 text-sm">
-        A selection of modern web creations and analytics workspaces designed with strict load limits, accessible structures, and fully responsive grid flows.
+        {{ ui.description }}
       </p>
     </div>
 
@@ -79,7 +79,7 @@
           <button 
             (click)="openProjectModal(p)"
             class="text-xs font-semibold text-emerald-400 hover:text-emerald-300 flex items-center space-x-1 cursor-pointer">
-            <span>View Details</span>
+            <span>{{ ui.viewDetails }}</span>
             <mat-icon>visibility</mat-icon>
           </button>
 
@@ -88,14 +88,14 @@
               [href]="p.githubUrl" 
               target="_blank" 
               class="h-10 w-10 flex items-center justify-center border border-white/10 bg-white/5 hover:bg-white/10 rounded-lg text-gray-300 hover:text-white transition-colors animate-all"
-              title="View on GitHub">
+              [title]="ui.githubTitle">
               <mat-icon class="scale-90">code</mat-icon>
             </a>
             <a 
               [href]="p.liveUrl" 
               target="_blank" 
               class="h-10 w-10 flex items-center justify-center border border-emerald-500/20 bg-emerald-500/10 hover:bg-emerald-500/20 rounded-lg text-emerald-400 hover:text-emerald-300 transition-colors animate-all"
-              title="Visit Live Demopage">
+              [title]="ui.liveTitle">
               <mat-icon class="scale-90">launch</mat-icon>
             </a>
           </div>
@@ -114,7 +114,7 @@
       <button 
         (click)="closeProjectModal()"
         class="absolute top-4 right-4 p-2 rounded-xl border border-white/10 bg-gray-950/60 text-gray-400 hover:text-white transition-colors focus:outline-none z-10 cursor-pointer"
-        title="Close dialog panel">
+        [title]="ui.closeDialogTitle">
         <mat-icon>close</mat-icon>
       </button>
 
@@ -148,13 +148,13 @@
         @if (proj.metrics) {
           <div class="p-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10 text-xs text-emerald-400 font-semibold flex items-center">
             <mat-icon class="mr-1.5 text-sm">trending_up</mat-icon>
-            <span>Speed and performance stats: {{ proj.metrics }}</span>
+            <span>{{ ui.metricPrefix }} {{ proj.metrics }}</span>
           </div>
         }
 
         <!-- Bullet descriptions lists -->
         <div class="space-y-2.5">
-          <span class="block font-mono text-[10px] text-gray-500 uppercase tracking-widest leading-none font-bold">Key Engineering Components:</span>
+          <span class="block font-mono text-[10px] text-gray-500 uppercase tracking-widest leading-none font-bold">{{ ui.featuresHeading }}</span>
           <ul class="space-y-2 text-xs text-gray-400">
             @for (feat of proj.features; track feat) {
               <li class="flex items-start">
@@ -167,7 +167,7 @@
 
         <!-- Tech tags lists -->
         <div class="space-y-1.5 pt-2">
-          <span class="block font-mono text-[10px] text-gray-500 uppercase tracking-widest leading-none font-bold">Engineered With:</span>
+          <span class="block font-mono text-[10px] text-gray-500 uppercase tracking-widest leading-none font-bold">{{ ui.techHeading }}</span>
           <div class="flex flex-wrap gap-1.5">
             @for (t of proj.tech; track t) {
               <span class="px-2.5 py-1 rounded bg-white/5 border border-white/5 text-[10px] text-mono text-gray-400 font-mono font-semibold">
@@ -185,14 +185,14 @@
           target="_blank" 
           class="flex items-center space-x-2 px-4 py-2.5 font-semibold text-xs text-gray-300 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:text-white transition-all">
           <mat-icon class="!text-sm">code</mat-icon>
-          <span>Repository</span>
+          <span>{{ ui.repositoryLabel }}</span>
         </a>
         <a 
           [href]="proj.liveUrl" 
           target="_blank" 
           class="flex items-center space-x-2 px-4 py-2.5 font-semibold text-xs text-white bg-emerald-500 rounded-xl hover:bg-emerald-600 transition-all">
           <mat-icon class="!text-sm">launch</mat-icon>
-          <span>Live Site URL</span>
+          <span>{{ ui.liveSiteLabel }}</span>
         </a>
       </div>
 

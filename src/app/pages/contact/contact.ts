@@ -16,6 +16,9 @@ export class Contact implements OnInit {
   portfolioData = PORTFOLIO_DATA;
   dev = PORTFOLIO_DATA.developer;
   testimonials = PORTFOLIO_DATA.testimonials;
+  ui = PORTFOLIO_DATA.ui.contact;
+  emailSocial = PORTFOLIO_DATA.socials.find(social => social.id === 'email');
+  emailDisplay = this.emailSocial?.url.replace('mailto:', '') || '';
 
   // Contact state signals
   contactFormSubmitted = signal<boolean>(false);
