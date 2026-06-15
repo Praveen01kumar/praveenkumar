@@ -679,8 +679,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/osmos.png",
       tech: ["Angular", "TypeScript", "PrimeNG", "AG Grid", "Node.js", "Express.js", "MySQL", "Chart.js"],
       features: ["Lead and customer lifecycle management", "Role-based access control and permissions", "Advanced reporting and analytics dashboards", "Workflow automation and task management", "Dynamic data grids with filtering and export functionality", "Customer communication and activity tracking"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://www.osmoscloud.com/",
+      liveUrl: "https://www.osmoscloud.com/",
       featured: true,
       metrics: "Enterprise-scale CRM platform serving multiple business operations"
     },
@@ -692,8 +692,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/partsandplanes.png",
       tech: ["Angular", "TypeScript", "AG Grid", "Bootstrap", "Node.js", "Express.js", "MySQL"],
       features: ["Aircraft parts inventory management", "Purchase order and procurement workflows", "Vendor and supplier management", "Advanced search and filtering capabilities", "Inventory tracking and stock monitoring", "Operational and compliance reporting"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://partsandplanes.com/",
+      liveUrl: "https://partsandplanes.com/",
       featured: true,
       metrics: "Large-scale aviation inventory management solution"
     },
@@ -705,8 +705,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/swipeby.png",
       tech: ["Angular", "TypeScript", "PrimeNG", "Node.js", "Express.js", "MongoDB"],
       features: ["Online ordering and checkout workflows", "Business and customer management", "Responsive user experience", "Order tracking and status management", "Integrated payment workflows", "Customer engagement tools"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://swipe.by/",
+      liveUrl: "https://swipe.by/",
       featured: true,
       metrics: "Modern digital ordering and commerce platform"
     },
@@ -718,8 +718,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/isils.png",
       tech: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Highcharts"],
       features: ["DNA sample lifecycle tracking", "Laboratory workflow management", "Test result processing and reporting", "Operational analytics dashboards", "Data visualization and monitoring", "Secure record management"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "http://isils-demo.anviam.in/",
+      liveUrl: "http://isils-demo.anviam.in/",
       featured: true,
       metrics: "Laboratory workflow automation and tracking system"
     },
@@ -731,8 +731,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/crmplatform.png",
       tech: ["Angular", "TypeScript", "PrimeNG", "MySQL", "Node.js", "Chart.js"],
       features: ["Customer and lead management", "Sales tracking and performance monitoring", "Interactive dashboards", "Role-based user management", "Business reporting and analytics", "Workflow automation"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://prepangular1.web.app/dash/analytical",
+      liveUrl: "https://prepangular1.web.app/dash/analytical",
       featured: false,
       metrics: "Improved customer and sales management processes"
     },
@@ -744,8 +744,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/learnbyte.png",
       tech: ["Angular", "TypeScript", "Bootstrap", "Node.js", "MongoDB"],
       features: ["Course and content management", "Student progress tracking", "Interactive learning experience", "Assessment and evaluation modules", "Responsive educational platform", "User and enrollment management"],
-      githubUrl: "https://learnbyte.web.app",
-      liveUrl: "https://learnbyte..web.app",
+      githubUrl: "https://learnbyte0.web.app/",
+      liveUrl: "https://learnbyte0.web.app/",
       featured: false,
       metrics: "Digital learning and educational management platform"
     },
@@ -757,8 +757,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/exbook.png",
       tech: ["Angular", "TypeScript", "Bootstrap", "Node.js", "MongoDB"],
       features: ["Book listing and management", "Book exchange workflows", "User profile management", "Search and filtering capabilities", "Inventory tracking", "Responsive user experience"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://stage-exbook.web.app/",
+      liveUrl: "https://stage-exbook.web.app/",
       featured: false,
       metrics: "Book sharing and exchange management solution"
     },
@@ -770,8 +770,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/govjobshub.png",
       tech: ["Angular", "TypeScript", "Bootstrap", "Node.js", "MongoDB"],
       features: ["Government job listings", "Recruitment notification management", "Search and category filtering", "Application guidance resources", "Exam and result updates", "Mobile responsive design"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://govjobshub.web.app/post",
+      liveUrl: "https://govjobshub.web.app/post",
       featured: false,
       metrics: "Centralized government job information platform"
     },
@@ -783,8 +783,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       image: "assets/projects/personalportfolio.png",
       tech: ["Angular", "TypeScript", "Tailwind CSS", "PrimeNG"],
       features: ["Interactive project showcase", "Professional timeline visualization", "Skills and technology presentation", "Responsive modern UI design", "Dynamic portfolio sections", "Performance-optimized architecture"],
-      githubUrl: "",
-      liveUrl: "",
+      githubUrl: "https://praveen1kumar.web.app/",
+      liveUrl: "https://praveen1kumar.web.app/",
       featured: true,
       metrics: "Comprehensive professional portfolio platform"
     },
@@ -794,26 +794,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description: "A fully responsive preschool website developed for Little Buds Garden Play School. The platform showcases admissions, academics, faculty, events, notices, gallery, contact information, and inquiry management with SEO optimization and server-side rendering.",
       category: "School Website",
       image: "assets/projects/littlebuds.png",
-      tech: [
-        "Angular",
-        "TypeScript",
-        "SCSS",
-        "Angular SSR",
-        "EmailJS",
-        "Hostinger"
-      ],
-      features: [
-        "SEO-optimized architecture",
-        "Server-side rendering (SSR)",
-        "Online admission inquiry system",
-        "Contact and communication forms",
-        "Events and notices management",
-        "Faculty and gallery sections",
-        "Mobile-first responsive design",
-        "Accessibility-focused implementation"
-      ],
-      githubUrl: "",
-      liveUrl: "https://lbgpssupaul.web.app",
+      tech: ["Angular", "TypeScript", "SCSS", "Angular SSR", "EmailJS", "Hostinger"],
+      features: ["SEO-optimized architecture", "Server-side rendering (SSR)", "Online admission inquiry system", "Contact and communication forms", "Events and notices management", "Faculty and gallery sections", "Mobile-first responsive design", "Accessibility-focused implementation"],
+      githubUrl: "https://lbgpssupaul.web.app/",
+      liveUrl: "https://lbgpssupaul.web.app/",
       featured: true,
       metrics: "Production-ready school management and admissions website"
     },
@@ -823,29 +807,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description: "A comprehensive school website developed for St. Xavier's Public School, Supaul. The platform provides admissions information, academic programs, faculty profiles, events, blogs, fee structures, results, gallery management, and inquiry handling through a modern responsive interface.",
       category: "School Website",
       image: "assets/projects/stxaviers.png",
-      tech: [
-        "Angular",
-        "TypeScript",
-        "SCSS",
-        "Angular SSR",
-        "EmailJS",
-        "Express",
-        "Hostinger"
-      ],
-      features: [
-        "SEO-optimized server-side rendering",
-        "Online admission inquiry system",
-        "Academic and curriculum showcase",
-        "Faculty and leadership profiles",
-        "School events and blog management",
-        "Fee structure and result sections",
-        "Integrated Google Maps location",
-        "Mobile-first responsive design",
-        "EmailJS contact integration",
-        "Performance-focused prerendering"
-      ],
-      githubUrl: "",
-      liveUrl: "https://stxavierspublicschools.in",
+      tech: ["Angular", "TypeScript", "SCSS", "Angular SSR", "EmailJS", "Express", "Hostinger"],
+      features: ["SEO-optimized server-side rendering", "Online admission inquiry system", "Academic and curriculum showcase", "Faculty and leadership profiles", "School events and blog management", "Fee structure and result sections", "Integrated Google Maps location", "Mobile-first responsive design", "EmailJS contact integration", "Performance-focused prerendering"],
+      githubUrl: "https://stxavierspublicschools.in/",
+      liveUrl: "https://stxavierspublicschools.in/",
       featured: true,
       metrics: "Production-ready educational institution website with admissions and information management"
     },
@@ -855,35 +820,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description: "A modern developer toolbox built with Angular 21, providing privacy-focused, offline-first utilities for developers. The platform includes JSON tools, Angular generators, TypeScript utilities, RxJS visualizers, security tools, regex testing, SEO generators, CSS playgrounds, and productivity-focused developer resources.",
       category: "Developer Tools",
       image: "assets/projects/devsight.png",
-      tech: [
-        "Angular 21",
-        "TypeScript",
-        "Angular Material",
-        "Angular SSR",
-        "Express",
-        "RxJS",
-        "Tailwind CSS",
-        "Google GenAI",
-        "Motion"
-      ],
-      features: [
-        "JSON formatter, validator, and minifier",
-        "Angular component and service generators",
-        "JWT decoder and security utilities",
-        "Password and UUID generators",
-        "Regex testing and debugging studio",
-        "RxJS stream visualization tools",
-        "TypeScript interface and model generators",
-        "SEO meta tag and schema generators",
-        "CSS and Tailwind visual playgrounds",
-        "Unix timestamp and date-time converters",
-        "100% client-side privacy-focused processing",
-        "Server-side rendering with Angular SSR",
-        "Mobile-first responsive design",
-        "Static content pages with SEO optimization"
-      ],
-      githubUrl: "",
-      liveUrl: "https://devsight.dev",
+      tech: ["Angular 21", "TypeScript", "Angular Material", "Angular SSR", "Express", "RxJS", "Tailwind CSS", "Google GenAI", "Motion"],
+      features: ["JSON formatter, validator, and minifier", "Angular component and service generators", "JWT decoder and security utilities", "Password and UUID generators", "Regex testing and debugging studio", "RxJS stream visualization tools", "TypeScript interface and model generators", "SEO meta tag and schema generators", "CSS and Tailwind visual playgrounds", "Unix timestamp and date-time converters", "100% client-side privacy-focused processing", "Server-side rendering with Angular SSR", "Mobile-first responsive design", "Static content pages with SEO optimization"],
+      githubUrl: "https://devsight0.web.app/",
+      liveUrl: "https://devsight0.web.app/",
       featured: true,
       metrics: "Enterprise-grade Angular 21 developer toolbox featuring 10+ utility categories and privacy-first offline processing"
     },
@@ -893,35 +833,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description: "An intelligent assessment platform that helps developers, students, and job seekers evaluate their skills through interactive coding challenges, aptitude tests, and competitive exam simulations. Built with Angular and optimized for performance, analytics, and user engagement.",
       category: "EdTech & Skill Assessment",
       image: "assets/projects/examio.png",
-      tech: [
-        "Angular 18",
-        "TypeScript",
-        "RxJS",
-        "Tailwind CSS",
-        "SCSS",
-        "Highlight.js",
-        "JSON-LD SEO",
-        "Google Authentication"
-      ],
-      features: [
-        "Interactive coding assessments",
-        "Programming language-specific quizzes",
-        "Technical interview preparation",
-        "Aptitude and reasoning examinations",
-        "Competitive exam mock tests",
-        "Real-time countdown timers",
-        "Automatic submission and answer locking",
-        "Custom quiz generation workflows",
-        "Difficulty-based question filtering",
-        "Detailed scorecards and reports",
-        "Performance tracking dashboard",
-        "Solution explanations and review mode",
-        "SEO-ready architecture",
-        "Social sharing metadata support",
-        "Responsive cross-device experience"
-      ],
-      githubUrl: "",
-      liveUrl: "https://examio-app.com",
+      tech: ["Angular 18", "TypeScript", "RxJS", "Tailwind CSS", "SCSS", "Highlight.js", "JSON-LD SEO", "Google Authentication"],
+      features: ["Interactive coding assessments", "Programming language-specific quizzes", "Technical interview preparation", "Aptitude and reasoning examinations", "Competitive exam mock tests", "Real-time countdown timers", "Automatic submission and answer locking", "Custom quiz generation workflows", "Difficulty-based question filtering", "Detailed scorecards and reports", "Performance tracking dashboard", "Solution explanations and review mode", "SEO-ready architecture", "Social sharing metadata support", "Responsive cross-device experience"],
+      githubUrl: "https://examio1.web.app/",
+      liveUrl: "https://examio1.web.app/",
       featured: true,
       metrics: "Smart assessment platform delivering coding, aptitude, and competitive exam testing with advanced analytics and configurable exam simulations"
     },
@@ -931,39 +846,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description: "An enterprise-grade pharmaceutical regulatory and quality management platform used to oversee medicine release testing, product compliance, stability analysis, and approval workflows across multiple countries. In this project, I worked as a key developer responsible for implementing critical frontend functionalities, building complex Angular 19 modules, and integrating GraphQL-based data services to support global regulatory operations. The system centralizes complex regulatory processes, laboratory testing data, and quality assurance operations into a unified analytics-driven ecosystem.",
       category: "Healthcare & Life Sciences",
       image: "assets/projects/epic.png",
-      tech: [
-        "Angular 19",
-        "GraphQL",
-        ".NET Core API",
-        "TypeScript",
-        "RxJS",
-        "ECharts",
-        "AG Grid",
-        "D3.js",
-        "EJS Templating",
-        "Interactive Maps",
-        "Workflow Diagrams",
-        "SQL Server"
-      ],
-      features: [
-        "End-to-end pharmaceutical release testing management",
-        "Multi-country regulatory compliance workflows",
-        "Country-specific rules, validation, and approval processes",
-        "Medicine stability and laboratory testing analysis",
-        "Batch release lifecycle tracking and monitoring",
-        "Advanced regulatory reporting dashboards",
-        "Interactive charts, graphs, and KPI visualizations",
-        "Enterprise-grade data grids with filtering and export",
-        "Geographical compliance visualization using maps",
-        "Process flow and workflow diagram visualization",
-        "Documented regulatory submission tracking",
-        "Audit-ready compliance history and traceability",
-        "Real-time operational insights and analytics",
-        "Dynamic UI rendering using EJS templates for reports",
-        "Scalable GraphQL-based data aggregation layer"
-      ],
-      githubUrl: "",
-      liveUrl: "",
+      tech: ["Angular 19", "GraphQL", ".NET Core API", "TypeScript", "RxJS", "ECharts", "AG Grid", "EJS Templating", "Interactive Maps", "Workflow Diagrams", "SQL Server"],
+      features: ["End-to-end pharmaceutical release testing management", "Multi-country regulatory compliance workflows", "Country-specific rules, validation, and approval processes", "Medicine stability and laboratory testing analysis", "Batch release lifecycle tracking and monitoring", "Advanced regulatory reporting dashboards", "Interactive charts, graphs, and KPI visualizations", "Enterprise-grade data grids with filtering and export", "Geographical compliance visualization using maps", "Process flow and workflow diagram visualization", "Documented regulatory submission tracking", "Audit-ready compliance history and traceability", "Real-time operational insights and analytics", "Dynamic UI rendering using EJS templates for reports", "Scalable GraphQL-based data aggregation layer"],
+      githubUrl: "https://credibleplanning.com/",
+      liveUrl: "https://credibleplanning.com/",
       featured: true,
       metrics: "Enterprise pharmaceutical platform supporting global medicine release testing, regulatory compliance, batch quality analysis, and multi-country approval workflows with advanced analytics and visualization systems"
     },
@@ -973,28 +859,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       description: "A modern AI-driven healthcare platform designed to streamline health data insights, patient-centric workflows, and intelligent healthcare automation. In this project, I worked as an Angular developer, contributing to the development of key frontend modules, reusable UI components, and performance-optimized application features to enhance user experience and platform responsiveness.",
       category: "AI Healthcare Platform",
       image: "assets/projects/healthorbit.png",
-      tech: [
-        "Angular",
-        "TypeScript",
-        "RxJS",
-        "SCSS",
-        "REST APIs",
-        "HTML5",
-        "CSS3",
-        "AI Integration"
-      ],
-      features: [
-        "AI-powered healthcare insights dashboard",
-        "Patient data visualization and management",
-        "Interactive and responsive UI components",
-        "Role-based access and user workflows",
-        "Real-time data updates and API integration",
-        "Modular and reusable Angular architecture",
-        "Performance-optimized frontend rendering",
-        "Healthcare analytics and reporting views",
-        "Secure and scalable application structure"
-      ],
-      githubUrl: "",
+      tech: ["Angular", "TypeScript", "RxJS", "SCSS", "REST APIs", "HTML5", "CSS3", "AI Integration"],
+      features: ["AI-powered healthcare insights dashboard", "Patient data visualization and management", "Interactive and responsive UI components", "Role-based access and user workflows", "Real-time data updates and API integration", "Modular and reusable Angular architecture", "Performance-optimized frontend rendering", "Healthcare analytics and reporting views", "Secure and scalable application structure"],
+      githubUrl: "https://healthorbit.ai/",
       liveUrl: "https://healthorbit.ai/",
       featured: true,
       metrics: "AI-powered healthcare platform enabling intelligent data insights, workflow automation, and modern patient-centric digital experiences"
@@ -1011,11 +878,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
         icon: "fact_check",
         badge: "Production Ready",
         tech: "Node.js / Express / Semantic Search",
-        details: [
-          "Chunking text using specific sliding window ratios to keep key facts",
-          "Injecting custom prompt context filters on-the-fly to limit model hallucinations",
-          "Automated fallback routes when database index scores fall below threshold"
-        ]
+        details: ["Chunking text using specific sliding window ratios to keep key facts", "Injecting custom prompt context filters on-the-fly to limit model hallucinations", "Automated fallback routes when database index scores fall below threshold"]
       },
       {
         id: "cog-2",
@@ -1024,11 +887,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
         icon: "integration_instructions",
         badge: "99.8% Reliability",
         tech: "Gemini Schema API / TypeScript",
-        details: [
-          "Restricting model outputs to precise JSON interfaces without post-processing regexes",
-          "Strict validation loops raising instant retry guidelines on broken payloads",
-          "Pre-compiled typings aligning directly with client database contracts"
-        ]
+        details: ["Restricting model outputs to precise JSON interfaces without post-processing regexes", "Strict validation loops raising instant retry guidelines on broken payloads", "Pre-compiled typings aligning directly with client database contracts"]
       },
       {
         id: "cog-3",
@@ -1037,11 +896,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
         icon: "settings_suggest",
         badge: "Advanced",
         tech: "Node.js / Express / Tool Calling",
-        details: [
-          "Declaring safe backend routes as tool parameters maps",
-          "Strict multi-turn state controller handling parallel function call requests",
-          "Custom validation gates requiring authorized approval of transactional requests"
-        ]
+        details: ["Declaring safe backend routes as tool parameters maps", "Strict multi-turn state controller handling parallel function call requests", "Custom validation gates requiring authorized approval of transactional requests"]
       }
     ]
   },
@@ -1052,18 +907,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       projectType: "Enterprise AI Infrastructure",
       problem: "A client software spent $14k monthly on foundation API calls with response delays averaging 4.2 seconds, stalling vital user activities.",
       solution: "Engineered a strict dual-path reasoning network on the Node backend. Introduced a local cached semantic database and configured contextual routing rules to resolve common questions immediately without hitting the foundation LLM.",
-      architecture: [
-        "Client browser interface -> Express server API controller gateway",
-        "Semantic search local cache validator checking historical entries match profiles",
-        "High-performance contextual router sending to gemini-3.1-flash-lite for general needs and gemini-3.5-flash for complex instructions",
-        "Response cache indexing payloads instantly into database index catalogs"
-      ],
+      architecture: ["Client browser interface -> Express server API controller gateway", "Semantic search local cache validator checking historical entries match profiles", "High-performance contextual router sending to gemini-3.1-flash-lite for general needs and gemini-3.5-flash for complex instructions", "Response cache indexing payloads instantly into database index catalogs"],
       challenges: "Balancing strict accuracy thresholds to prevent historical caching responses from feeding stale suggestions to client users.",
-      improvements: [
-        "Reduced Monthly API Bills: 78% reduction ($14,000 to $3,080)",
-        "Accelerated Core Response Speeds: From 4.2s average to 450ms matching cached segments",
-        "Optimized Success Ratings: Satisfied query feedback rose to 94.6%"
-      ],
+      improvements: ["Reduced Monthly API Bills: 78% reduction ($14,000 to $3,080)", "Accelerated Core Response Speeds: From 4.2s average to 450ms matching cached segments", "Optimized Success Ratings: Satisfied query feedback rose to 94.6%"],
       outcome: "Designed a lightweight, highly resilient Express microservice that optimized foundation API calls to only necessary tasks, significantly optimizing operational costs.",
       metrics: "78% Cost Drop & Speed Jumped 9x"
     },
@@ -1073,17 +919,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       projectType: "SaaS Dashboard Redesign",
       problem: "A high-traffic admin site loaded under heavy data arrays, causing browser memory usage to exceed 2.4 GB and resulting in severe page lag.",
       solution: "Refactored the core application into Angular zoneless standalone nodes. Swapped out obsolete NgModules for reactive Signals, implemented virtual grid structures, and optimized server-side rendering strategies.",
-      architecture: [
-        "Angular template standalone layouts binding directly to reactive Signals",
-        "Optimized server side rendering engine serving cached layout assets",
-        "Virtual scrolling collection lists keeping screen DOM counts constant at under 120 elements"
-      ],
+      architecture: ["Angular template standalone layouts binding directly to reactive Signals", "Optimized server side rendering engine serving cached layout assets", "Virtual scrolling collection lists keeping screen DOM counts constant at under 120 elements"],
       challenges: "Safely decoupled complex multi-level root module chains without breaking historic client routes and assets paths.",
-      improvements: [
-        "Secured Browser Memory Efficiency: Slashed memory usage from 2.4 GB down to 210 MB",
-        "Improved Page Render Speed: Initial load reduced from 12.8 seconds to 1.9 seconds",
-        "Improved Accessibility: Resolved template structures to fully achieve strict WCAG 2.1 AA scores"
-      ],
+      improvements: ["Secured Browser Memory Efficiency: Slashed memory usage from 2.4 GB down to 210 MB", "Improved Page Render Speed: Initial load reduced from 12.8 seconds to 1.9 seconds", "Improved Accessibility: Resolved template structures to fully achieve strict WCAG 2.1 AA scores"],
       outcome: "Built a lightning-fast, accessible workspace interface that delivers responsive visual updates even when rendering massive datasets.",
       metrics: "91% Memory Slashed | WCAG AA Certified"
     }
@@ -1095,11 +933,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       company: "Bihar School Examination Board (BSEB)",
       location: "Bihar, India",
       period: "2015 - 2016",
-      achievements: [
-        "Completed secondary education with a strong foundation in Mathematics, Science, Languages, and Social Studies.",
-        "Developed analytical and problem-solving skills through academic coursework.",
-        "Achieved an overall score of 75.40%."
-      ],
+      achievements: ["Completed secondary education with a strong foundation in Mathematics, Science, Languages, and Social Studies.", "Developed analytical and problem-solving skills through academic coursework.", "Achieved an overall score of 75.40%."],
       type: "education",
       skillsUsed: ["Mathematics", "Science", "Social Studies", "Languages"],
       metricsText: "Percentage: 75.40%"
@@ -1110,11 +944,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       company: "Bihar School Examination Board (BSEB)",
       location: "Bihar, India",
       period: "2016 - 2018",
-      achievements: [
-        "Pursued Science stream with a focus on Mathematics, Physics, and Chemistry.",
-        "Strengthened logical reasoning and quantitative aptitude skills.",
-        "Successfully completed Intermediate education with 66.20% marks."
-      ],
+      achievements: ["Pursued Science stream with a focus on Mathematics, Physics, and Chemistry.", "Strengthened logical reasoning and quantitative aptitude skills.", "Successfully completed Intermediate education with 66.20% marks."],
       type: "education",
       skillsUsed: ["Mathematics", "Physics", "Chemistry", "Problem Solving"],
       metricsText: "Percentage: 66.20%"
@@ -1125,20 +955,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       company: "Gulzar Group of Institutes, IK Gujral PTU",
       location: "Khanna, Punjab, India",
       period: "2018 - 2022",
-      achievements: [
-        "Completed undergraduate studies in Computer Science and Engineering.",
-        "Specialized in programming, algorithms, software development, and database management.",
-        "Built a strong foundation for a professional career in software engineering.",
-        "Graduated with an overall academic score of 75.53% (Grade A)."
-      ],
+      achievements: ["Completed undergraduate studies in Computer Science and Engineering.", "Specialized in programming, algorithms, software development, and database management.", "Built a strong foundation for a professional career in software engineering.", "Graduated with an overall academic score of 75.53% (Grade A)."],
       type: "education",
-      skillsUsed: [
-        "Programming",
-        "Data Structures",
-        "Algorithms",
-        "Database Management",
-        "Software Engineering"
-      ],
+      skillsUsed: ["Programming", "Data Structures", "Algorithms", "Database Management", "Software Engineering"],
       metricsText: "Percentage: 75.53% (A)"
     },
     {
@@ -1147,21 +966,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       company: "Anviam Solutions Pvt. Ltd.",
       location: "Mohali, Phase 8B, India",
       period: "Feb 2022 - Aug 2022",
-      achievements: [
-        "Worked as an intern for 6 months, gaining hands-on experience with HTML, CSS, and JavaScript.",
-        "Developed proficiency in Angular, TypeScript, and Angular Material.",
-        "Built responsive user interfaces using Angular Material components.",
-        "Collaborated with team members to integrate frontend applications with backend APIs."
-      ],
+      achievements: ["Worked as an intern for 6 months, gaining hands-on experience with HTML, CSS, and JavaScript.", "Developed proficiency in Angular, TypeScript, and Angular Material.", "Built responsive user interfaces using Angular Material components.", "Collaborated with team members to integrate frontend applications with backend APIs."],
       type: "work",
-      skillsUsed: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Angular",
-        "TypeScript",
-        "Angular Material"
-      ],
+      skillsUsed: ["HTML", "CSS", "JavaScript", "Angular", "TypeScript", "Angular Material"],
       metricsText: "6 Months Internship"
     },
     {
@@ -1170,31 +977,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       company: "Anviam Solutions Pvt. Ltd.",
       location: "Mohali, Phase 8B, India",
       period: "Aug 2022 - Aug 2024",
-      achievements: [
-        "Developed and maintained frontend applications using Angular, Angular CLI, and Angular Material.",
-        "Implemented responsive user interfaces with Bootstrap and Tailwind CSS.",
-        "Integrated interactive dashboards and reports using Chart.js, mChart, and Highcharts.",
-        "Collaborated with backend teams to integrate Angular applications with Node.js and Express.js APIs.",
-        "Designed and implemented scalable RESTful APIs using Node.js and Express.js.",
-        "Managed databases including MySQL and MongoDB.",
-        "Implemented authentication and authorization using JWT and OAuth.",
-        "Utilized Git, GitHub, GitLab, and Bitbucket for version control and collaboration."
-      ],
+      achievements: ["Developed and maintained frontend applications using Angular, Angular CLI, and Angular Material.", "Implemented responsive user interfaces with Bootstrap and Tailwind CSS.", "Integrated interactive dashboards and reports using Chart.js, mChart, and Highcharts.", "Collaborated with backend teams to integrate Angular applications with Node.js and Express.js APIs.", "Designed and implemented scalable RESTful APIs using Node.js and Express.js.", "Managed databases including MySQL and MongoDB.", "Implemented authentication and authorization using JWT and OAuth.", "Utilized Git, GitHub, GitLab, and Bitbucket for version control and collaboration."],
       type: "work",
-      skillsUsed: [
-        "Angular",
-        "Angular Material",
-        "TypeScript",
-        "Bootstrap",
-        "Tailwind CSS",
-        "Node.js",
-        "Express.js",
-        "MySQL",
-        "MongoDB",
-        "JWT",
-        "OAuth",
-        "Git"
-      ],
+      skillsUsed: ["Angular", "Angular Material", "TypeScript", "Bootstrap", "Tailwind CSS", "Node.js", "Express.js", "MySQL", "MongoDB", "JWT", "OAuth", "Git"],
       metricsText: "2+ Years Professional Experience"
     },
     {
@@ -1203,18 +988,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       company: "Lovely Professional University",
       location: "Punjab, India",
       period: "2024 - 2026",
-      achievements: [
-        "Currently pursuing MBA with specialization in Business Analytics.",
-        "Developing expertise in business intelligence, analytics, and data-driven decision making.",
-        "Combining technical and managerial skills to solve complex business challenges."
-      ],
+      achievements: ["Currently pursuing MBA with specialization in Business Analytics.", "Developing expertise in business intelligence, analytics, and data-driven decision making.", "Combining technical and managerial skills to solve complex business challenges."],
       type: "education",
-      skillsUsed: [
-        "Business Analytics",
-        "Data Analysis",
-        "Business Intelligence",
-        "Strategic Management"
-      ],
+      skillsUsed: ["Business Analytics", "Data Analysis", "Business Intelligence", "Strategic Management"],
       metricsText: "Pursuing"
     },
     {
@@ -1234,21 +1010,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Designed and developed the company project 'Credible Planning' from the ground up, contributing to architecture, UI development, and feature implementation."
       ],
       type: "work",
-      skillsUsed: [
-        "Angular",
-        "TypeScript",
-        "Angular Standalone Components",
-        "GraphQL",
-        ".NET API Integration",
-        "Syncfusion EJ2",
-        "Charts & Data Visualization",
-        "Diagram Components",
-        "AI Integration",
-        "REST APIs",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
+      skillsUsed: ["Angular", "TypeScript", "Angular Standalone Components", "GraphQL", ".NET API Integration", "Syncfusion EJ2", "Charts & Data Visualization", "Diagram Components", "AI Integration", "REST APIs", "JavaScript", "HTML", "CSS"],
       metricsText: "Enterprise Product Development"
     }
   ],
